@@ -52,8 +52,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-16T06:03:37.978812+00:00",
-  "sector_relative_strength": 69.4
+  "last_updated": "2026-12-16T09:32:49.669687+00:00",
+  "sector_relative_strength": 65.6
  },
  {
   "symbol": "ACN",
@@ -110,8 +110,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-16T06:03:38.373841+00:00",
-  "sector_relative_strength": -1.9
+  "last_updated": "2026-12-16T09:32:50.006842+00:00",
+  "sector_relative_strength": -5.6
  },
  {
   "symbol": "A",
@@ -154,7 +154,7 @@
    "\u2713 ROE 20%"
   ],
   "technical_summary": "Uptrend, RSI 45, ADX 20, MACD hist -0.91, vol 0.7x avg, patterns: Doji",
-  "fundamental_summary": "PE 34.093204, PEG 6.17, ROE 20%, D/E 46.759, rev growth 10%",
+  "fundamental_summary": "PE 33.895756, PEG 6.17, ROE 20%, D/E 46.759, rev growth 10%",
   "investment_thesis": "Uptrend; price 174.7 vs 50EMA 174.3 / 200EMA 152.7. Fundamentals score 71/100 (ROE 20%, earnings growth 4%). Constructive but awaiting fuller confirmation.",
   "key_strengths": [
    "High ROE (20%)",
@@ -165,8 +165,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-16T06:03:37.989048+00:00",
-  "sector_relative_strength": 19.6
+  "last_updated": "2026-12-16T09:32:49.733191+00:00",
+  "sector_relative_strength": 15.9
  },
  {
   "symbol": "ADP",
@@ -219,8 +219,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-16T06:03:38.412489+00:00",
-  "sector_relative_strength": -1.9
+  "last_updated": "2026-12-16T09:32:50.092143+00:00",
+  "sector_relative_strength": -5.6
  },
  {
   "symbol": "ABBV",
@@ -271,58 +271,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-16T06:03:38.036512+00:00",
-  "sector_relative_strength": 19.6
- },
- {
-  "symbol": "AJG",
-  "company_name": "AJG",
-  "sector": "Unknown",
-  "industry": "Unknown",
-  "current_price": 273.03,
-  "technical_score": 71.1,
-  "fundamental_score": 50.0,
-  "momentum_score": 52.3,
-  "quality_score": 50.0,
-  "risk_score": 60.0,
-  "overall_score": 58.2,
-  "recommendation": "HOLD",
-  "target_price": 273.03,
-  "upside_percent": 0.0,
-  "stop_loss": 251.19,
-  "entry_signal": "NO ENTRY",
-  "entry_score": 80.0,
-  "entry_zone_low": 272.5,
-  "entry_zone_high": 298.71,
-  "risk_reward": 0.0,
-  "extension_atr": -1.2,
-  "entry_note": "Price is -1.2 ATRs above 20EMA, RSI 43, 1-month move -3%, risk-reward 0.0:1 at current price. Not a buy candidate.",
-  "week52_position": 77.6,
-  "data_quality": "1/12",
-  "data_quality_pct": 8,
-  "score_drivers": [
-   "\u2713 price vs 200EMA",
-   "\u2713 price vs 50EMA",
-   "\u2713 50>200 EMA structure",
-   "\u2713 golden cross (recent)",
-   "\u2713 higher highs & lows",
-   "\u2717 accumulation (A/D)",
-   "\u2717 RSI healthy (43)",
-   "\u2717 MACD positive"
-  ],
-  "technical_summary": "Uptrend, RSI 43, ADX 22, MACD hist -2.55, vol 0.8x avg",
-  "fundamental_summary": "PE n/a, PEG n/a, ROE 0%, D/E n/a, rev growth 0%",
-  "investment_thesis": "Uptrend; price 273.0 vs 50EMA 272.5 / 200EMA 253.3. Fundamentals score 50/100 (ROE 0%, earnings growth 0%). Mixed signals; no edge at current levels.",
-  "key_strengths": [
-   "Uptrend",
-   "Recent golden cross"
-  ],
-  "key_risks": [
-   "Standard market risk"
-  ],
-  "is_breakout": false,
-  "last_updated": "2026-12-16T06:03:38.708311+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-16T09:32:49.671627+00:00",
+  "sector_relative_strength": 15.9
  },
  {
   "symbol": "ADI",
@@ -375,8 +325,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-16T06:03:38.337122+00:00",
-  "sector_relative_strength": -1.9
+  "last_updated": "2026-12-16T09:32:50.103431+00:00",
+  "sector_relative_strength": -5.6
  },
  {
   "symbol": "ACGL",
@@ -429,8 +379,8 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-16T06:03:37.976161+00:00",
-  "sector_relative_strength": -18.8
+  "last_updated": "2026-12-16T09:32:49.686543+00:00",
+  "sector_relative_strength": -22.6
  },
  {
   "symbol": "AAPL",
@@ -482,110 +432,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-16T06:03:38.019114+00:00",
-  "sector_relative_strength": -1.9
- },
- {
-  "symbol": "AIZ",
-  "company_name": "AIZ",
-  "sector": "Unknown",
-  "industry": "Unknown",
-  "current_price": 300.73,
-  "technical_score": 53.5,
-  "fundamental_score": 50.0,
-  "momentum_score": 29.4,
-  "quality_score": 50.0,
-  "risk_score": 60.0,
-  "overall_score": 48.6,
-  "recommendation": "HOLD",
-  "target_price": 300.73,
-  "upside_percent": -0.0,
-  "stop_loss": 276.67,
-  "entry_signal": "NO ENTRY",
-  "entry_score": 75.0,
-  "entry_zone_low": 303.05,
-  "entry_zone_high": 330.64,
-  "risk_reward": 0,
-  "extension_atr": -1.7,
-  "entry_note": "Price is -1.7 ATRs above 20EMA, RSI 39, 1-month move -6%, risk-reward 0.0:1 at current price. Not a buy candidate.",
-  "week52_position": 76.8,
-  "data_quality": "1/12",
-  "data_quality_pct": 8,
-  "score_drivers": [
-   "\u2713 price vs 200EMA",
-   "\u2717 price vs 50EMA",
-   "\u2713 50>200 EMA structure",
-   "\u2713 higher highs & lows",
-   "\u2717 accumulation (A/D)",
-   "\u2717 RSI healthy (39)",
-   "\u2717 MACD positive"
-  ],
-  "technical_summary": "Sideways, RSI 39, ADX 31, MACD hist -3.39, vol 1.0x avg, patterns: Bearish Marubozu",
-  "fundamental_summary": "PE n/a, PEG n/a, ROE 0%, D/E n/a, rev growth 0%",
-  "investment_thesis": "Sideways; price 300.7 vs 50EMA 303.1 / 200EMA 272.2. Fundamentals score 50/100 (ROE 0%, earnings growth 0%). Mixed signals; no edge at current levels.",
-  "key_strengths": [
-   "None notable"
-  ],
-  "key_risks": [
-   "Standard market risk"
-  ],
-  "is_breakout": false,
-  "last_updated": "2026-12-16T06:03:38.737550+00:00",
-  "sector_relative_strength": -9.7
- },
- {
-  "symbol": "AEE",
-  "company_name": "Ameren Corporation",
-  "sector": "Utilities",
-  "industry": "Utilities - Regulated Electric",
-  "current_price": 105.78,
-  "technical_score": 42.0,
-  "fundamental_score": 53.0,
-  "momentum_score": 3.3,
-  "quality_score": 73.0,
-  "risk_score": 60.0,
-  "overall_score": 44.1,
-  "recommendation": "HOLD",
-  "target_price": 105.78,
-  "upside_percent": 0.0,
-  "stop_loss": 97.32,
-  "entry_signal": "NO ENTRY",
-  "entry_score": 75.0,
-  "entry_zone_low": 109.5,
-  "entry_zone_high": 115.74,
-  "risk_reward": 0.0,
-  "extension_atr": -2.4,
-  "entry_note": "Price is -2.4 ATRs above 20EMA, RSI 32, 1-month move -7%, risk-reward 0.0:1 at current price. Not a buy candidate.",
-  "week52_position": 52.0,
-  "data_quality": "12/12",
-  "data_quality_pct": 100,
-  "score_drivers": [
-   "\u2717 price vs 200EMA",
-   "\u2717 price vs 50EMA",
-   "\u2713 50>200 EMA structure",
-   "\u2713 golden cross (recent)",
-   "\u2713 higher highs & lows",
-   "\u2717 accumulation (A/D)",
-   "\u2717 RSI healthy (32)",
-   "\u2717 MACD positive",
-   "\u2713 PE 18",
-   "\u2717 earnings growth 3%",
-   "\u2717 revenue growth 7%",
-   "\u2717 D/E 157",
-   "\u2717 ROE 12%"
-  ],
-  "technical_summary": "Sideways, RSI 32, ADX 33, MACD hist -1.10, vol 1.4x avg, patterns: Bearish Marubozu, Doji",
-  "fundamental_summary": "PE 18.16174, PEG 2.16, ROE 12%, D/E 157.038, rev growth 7%",
-  "investment_thesis": "Sideways; price 105.8 vs 50EMA 109.5 / 200EMA 106.6. Fundamentals score 53/100 (ROE 12%, earnings growth 3%). Mixed signals; no edge at current levels.",
-  "key_strengths": [
-   "Recent golden cross"
-  ],
-  "key_risks": [
-   "Elevated leverage"
-  ],
-  "is_breakout": false,
-  "last_updated": "2026-12-16T06:03:38.718076+00:00",
-  "sector_relative_strength": -23.2
+  "last_updated": "2026-12-16T09:32:49.735579+00:00",
+  "sector_relative_strength": -5.6
  },
  {
   "symbol": "ABT",
@@ -629,7 +477,7 @@
    "\u2717 ROE 9%"
   ],
   "technical_summary": "Sideways, RSI 46, ADX 11, MACD hist -0.26, vol 0.8x avg, patterns: Bearish Engulfing",
-  "fundamental_summary": "PE 38.600742, PEG 16.58, ROE 9%, D/E 60.899, rev growth 14%",
+  "fundamental_summary": "PE 38.745316, PEG 16.58, ROE 9%, D/E 60.899, rev growth 14%",
   "investment_thesis": "Sideways; price 103.7 vs 50EMA 105.1 / 200EMA 104.6. Fundamentals score 58/100 (ROE 9%, earnings growth -44%). Deteriorating fundamentals/technicals; capital better deployed elsewhere.",
   "key_strengths": [
    "Recent golden cross"
@@ -638,8 +486,8 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-16T06:03:38.026151+00:00",
-  "sector_relative_strength": 19.6
+  "last_updated": "2026-12-16T09:32:49.700034+00:00",
+  "sector_relative_strength": 15.9
  },
  {
   "symbol": "ADBE",
@@ -691,8 +539,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-16T06:03:38.312202+00:00",
-  "sector_relative_strength": -1.9
+  "last_updated": "2026-12-16T09:32:50.017799+00:00",
+  "sector_relative_strength": -5.6
  },
  {
   "symbol": "ADSK",
@@ -747,56 +595,57 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-16T06:03:38.375692+00:00",
-  "sector_relative_strength": -1.9
+  "last_updated": "2026-12-16T09:32:50.064246+00:00",
+  "sector_relative_strength": -5.6
  },
  {
-  "symbol": "AFL",
-  "company_name": "AFL",
+  "symbol": "AEE",
+  "company_name": "AEE",
   "sector": "Unknown",
   "industry": "Unknown",
-  "current_price": 112.19,
-  "technical_score": 39.3,
+  "current_price": 105.78,
+  "technical_score": 42.0,
   "fundamental_score": 50.0,
-  "momentum_score": 0,
+  "momentum_score": 3.3,
   "quality_score": 50.0,
   "risk_score": 60.0,
-  "overall_score": 39.2,
+  "overall_score": 40.7,
   "recommendation": "HOLD",
-  "target_price": 112.19,
-  "upside_percent": -0.0,
-  "stop_loss": 103.21,
+  "target_price": 105.78,
+  "upside_percent": 0.0,
+  "stop_loss": 97.32,
   "entry_signal": "NO ENTRY",
   "entry_score": 75.0,
-  "entry_zone_low": 121.94,
-  "entry_zone_high": 131.22,
-  "risk_reward": 0,
-  "extension_atr": -3.7,
-  "entry_note": "Price is -3.7 ATRs above 20EMA, RSI 23, 1-month move -12%, risk-reward 0.0:1 at current price. Not a buy candidate.",
-  "week52_position": 30.3,
+  "entry_zone_low": 109.5,
+  "entry_zone_high": 115.74,
+  "risk_reward": 0.0,
+  "extension_atr": -2.4,
+  "entry_note": "Price is -2.4 ATRs above 20EMA, RSI 32, 1-month move -7%, risk-reward 0.0:1 at current price. Not a buy candidate.",
+  "week52_position": 52.0,
   "data_quality": "1/12",
   "data_quality_pct": 8,
   "score_drivers": [
    "\u2717 price vs 200EMA",
    "\u2717 price vs 50EMA",
    "\u2713 50>200 EMA structure",
+   "\u2713 golden cross (recent)",
    "\u2713 higher highs & lows",
    "\u2717 accumulation (A/D)",
-   "\u2717 RSI healthy (23)",
+   "\u2717 RSI healthy (32)",
    "\u2717 MACD positive"
   ],
-  "technical_summary": "Sideways, RSI 23, ADX 31, MACD hist -1.50, vol 1.2x avg",
+  "technical_summary": "Sideways, RSI 32, ADX 33, MACD hist -1.10, vol 1.4x avg, patterns: Bearish Marubozu, Doji",
   "fundamental_summary": "PE n/a, PEG n/a, ROE 0%, D/E n/a, rev growth 0%",
-  "investment_thesis": "Sideways; price 112.2 vs 50EMA 121.9 / 200EMA 117.2. Fundamentals score 50/100 (ROE 0%, earnings growth 0%). Mixed signals; no edge at current levels.",
+  "investment_thesis": "Sideways; price 105.8 vs 50EMA 109.5 / 200EMA 106.6. Fundamentals score 50/100 (ROE 0%, earnings growth 0%). Mixed signals; no edge at current levels.",
   "key_strengths": [
-   "None notable"
+   "Recent golden cross"
   ],
   "key_risks": [
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-16T06:03:38.745461+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-16T09:32:50.261381+00:00",
+  "sector_relative_strength": -27.0
  },
  {
   "symbol": "ADM",
@@ -851,105 +700,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-16T06:03:38.408881+00:00",
-  "sector_relative_strength": -26.5
- },
- {
-  "symbol": "AEP",
-  "company_name": "AEP",
-  "sector": "Unknown",
-  "industry": "Unknown",
-  "current_price": 122.81,
-  "technical_score": 31.0,
-  "fundamental_score": 50.0,
-  "momentum_score": 2.5,
-  "quality_score": 50.0,
-  "risk_score": 60.0,
-  "overall_score": 36.7,
-  "recommendation": "HOLD",
-  "target_price": 122.81,
-  "upside_percent": 0.0,
-  "stop_loss": 112.99,
-  "entry_signal": "NO ENTRY",
-  "entry_score": 75.0,
-  "entry_zone_low": 126.16,
-  "entry_zone_high": 132.21,
-  "risk_reward": 0.0,
-  "extension_atr": -1.4,
-  "entry_note": "Price is -1.4 ATRs above 20EMA, RSI 40, 1-month move -5%, risk-reward 0.0:1 at current price. Not a buy candidate.",
-  "week52_position": 46.5,
-  "data_quality": "1/12",
-  "data_quality_pct": 8,
-  "score_drivers": [
-   "\u2717 price vs 200EMA",
-   "\u2717 price vs 50EMA",
-   "\u2713 50>200 EMA structure",
-   "\u2713 golden cross (recent)",
-   "\u2713 higher highs & lows",
-   "\u2717 accumulation (A/D)",
-   "\u2717 RSI healthy (40)",
-   "\u2717 MACD positive"
-  ],
-  "technical_summary": "Sideways, RSI 40, ADX 17, MACD hist -0.78, vol 1.1x avg, patterns: Bearish Marubozu",
-  "fundamental_summary": "PE n/a, PEG n/a, ROE 0%, D/E n/a, rev growth 0%",
-  "investment_thesis": "Sideways; price 122.8 vs 50EMA 126.2 / 200EMA 124.1. Fundamentals score 50/100 (ROE 0%, earnings growth 0%). Mixed signals; no edge at current levels.",
-  "key_strengths": [
-   "Recent golden cross"
-  ],
-  "key_risks": [
-   "Standard market risk"
-  ],
-  "is_breakout": false,
-  "last_updated": "2026-12-16T06:03:38.746237+00:00",
-  "sector_relative_strength": -9.7
- },
- {
-  "symbol": "AIG",
-  "company_name": "AIG",
-  "sector": "Unknown",
-  "industry": "Unknown",
-  "current_price": 73.95,
-  "technical_score": 31.1,
-  "fundamental_score": 50.0,
-  "momentum_score": 0,
-  "quality_score": 50.0,
-  "risk_score": 60.0,
-  "overall_score": 36.4,
-  "recommendation": "HOLD",
-  "target_price": 73.95,
-  "upside_percent": 0.0,
-  "stop_loss": 68.03,
-  "entry_signal": "NO ENTRY",
-  "entry_score": 75.0,
-  "entry_zone_low": 79.22,
-  "entry_zone_high": 84.33,
-  "risk_reward": 0.0,
-  "extension_atr": -2.9,
-  "entry_note": "Price is -2.9 ATRs above 20EMA, RSI 30, 1-month move -11%, risk-reward 0.0:1 at current price. Not a buy candidate.",
-  "week52_position": 25.7,
-  "data_quality": "1/12",
-  "data_quality_pct": 8,
-  "score_drivers": [
-   "\u2717 price vs 200EMA",
-   "\u2717 price vs 50EMA",
-   "\u2713 50>200 EMA structure",
-   "\u2713 golden cross (recent)",
-   "\u2713 higher highs & lows",
-   "\u2717 accumulation (A/D)",
-   "\u2717 RSI healthy (30)",
-   "\u2717 MACD positive"
-  ],
-  "technical_summary": "Sideways, RSI 30, ADX 22, MACD hist -0.85, vol 1.0x avg",
-  "fundamental_summary": "PE n/a, PEG n/a, ROE 0%, D/E n/a, rev growth 0%",
-  "investment_thesis": "Sideways; price 73.9 vs 50EMA 79.2 / 200EMA 77.6. Fundamentals score 50/100 (ROE 0%, earnings growth 0%). Mixed signals; no edge at current levels.",
-  "key_strengths": [
-   "Recent golden cross"
-  ],
-  "key_risks": [
-   "Standard market risk"
-  ],
-  "is_breakout": false,
-  "last_updated": "2026-12-16T06:03:38.774449+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-16T09:32:50.082764+00:00",
+  "sector_relative_strength": -30.3
  }
 ]
