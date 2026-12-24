@@ -54,7 +54,7 @@
    "Rich valuation (PE 65)"
   ],
   "is_breakout": true,
-  "last_updated": "2026-12-23T19:13:51.422532+00:00",
+  "last_updated": "2026-12-24T01:36:51.970745+00:00",
   "sector_relative_strength": 0.0
  },
  {
@@ -111,8 +111,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:43.229007+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:45.392533+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "BLS",
@@ -168,7 +168,7 @@
    "Standard market risk"
   ],
   "is_breakout": true,
-  "last_updated": "2026-12-23T19:13:42.939940+00:00",
+  "last_updated": "2026-12-24T01:36:45.039059+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -224,7 +224,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:40.789790+00:00",
+  "last_updated": "2026-12-24T01:36:43.574707+00:00",
   "sector_relative_strength": 23.1
  },
  {
@@ -282,7 +282,7 @@
    "Rich valuation (PE 108)"
   ],
   "is_breakout": true,
-  "last_updated": "2026-12-23T19:14:03.695458+00:00",
+  "last_updated": "2026-12-24T01:37:02.215464+00:00",
   "sector_relative_strength": 23.1
  },
  {
@@ -339,7 +339,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:01.261686+00:00",
+  "last_updated": "2026-12-24T01:37:00.271579+00:00",
   "sector_relative_strength": -3.6
  },
  {
@@ -395,7 +395,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:47.839857+00:00",
+  "last_updated": "2026-12-24T01:36:49.112541+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -452,8 +452,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:49.889637+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:50.767765+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "M&M",
@@ -510,7 +510,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:57.461789+00:00",
+  "last_updated": "2026-12-24T01:36:57.008082+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -554,7 +554,7 @@
    "\u2713 ROE 25%"
   ],
   "technical_summary": "Strong Uptrend, RSI 57, ADX 43, MACD hist -7.02, vol 1.6x avg, patterns: Bearish Engulfing, Doji",
-  "fundamental_summary": "PE 30.917774, PEG 0.9, ROE 25%, D/E 6.634, rev growth 19%",
+  "fundamental_summary": "PE 30.874622, PEG 0.9, ROE 25%, D/E 6.634, rev growth 19%",
   "investment_thesis": "Strong Uptrend; price 1319.9 vs 50EMA 1241.8 / 200EMA 1110.5. Fundamentals score 100/100 (ROE 25%, earnings growth 82%). Both pillars aligned \u2014 institutional-quality setup.",
   "key_strengths": [
    "High ROE (25%)",
@@ -567,7 +567,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:38.148972+00:00",
+  "last_updated": "2026-12-24T01:36:41.047242+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -624,8 +624,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:52.545508+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:36:52.891014+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "FSL",
@@ -682,7 +682,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:48.614956+00:00",
+  "last_updated": "2026-12-24T01:36:49.843128+00:00",
   "sector_relative_strength": 3.3
  },
  {
@@ -739,7 +739,7 @@
    "Rich valuation (PE 69)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:58.053624+00:00",
+  "last_updated": "2026-12-24T01:36:57.471961+00:00",
   "sector_relative_strength": 23.1
  },
  {
@@ -795,8 +795,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:05.292111+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:37:03.533392+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "PRIVISCL",
@@ -853,8 +853,8 @@
    "Overbought (RSI > 75)"
   ],
   "is_breakout": true,
-  "last_updated": "2026-12-23T19:14:02.605116+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:37:01.343150+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "CEMPRO",
@@ -910,7 +910,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:44.113274+00:00",
+  "last_updated": "2026-12-24T01:36:46.123437+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -966,7 +966,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:57.015255+00:00",
+  "last_updated": "2026-12-24T01:36:56.599337+00:00",
   "sector_relative_strength": 1.4
  },
  {
@@ -1022,7 +1022,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:58.368336+00:00",
+  "last_updated": "2026-12-24T01:36:57.756167+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -1078,7 +1078,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:46.996343+00:00",
+  "last_updated": "2026-12-24T01:36:48.538233+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -1135,7 +1135,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:48.829007+00:00",
+  "last_updated": "2026-12-24T01:36:49.901889+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -1189,8 +1189,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:56.258333+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:55.884671+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "HAL",
@@ -1246,7 +1246,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:50.188626+00:00",
+  "last_updated": "2026-12-24T01:36:51.024720+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -1303,7 +1303,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:06.963679+00:00",
+  "last_updated": "2026-12-24T01:37:05.386026+00:00",
   "sector_relative_strength": 3.3
  },
  {
@@ -1362,8 +1362,8 @@
    "Declining earnings"
   ],
   "is_breakout": true,
-  "last_updated": "2026-12-23T19:13:39.454550+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:42.007719+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "BANKBARODA",
@@ -1418,8 +1418,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:41.584242+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:44.206421+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "MCX",
@@ -1475,8 +1475,8 @@
    "Rich valuation (PE 69)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:58.155274+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:57.432951+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "ASTERDM",
@@ -1534,7 +1534,7 @@
    "Rich valuation (PE 109)"
   ],
   "is_breakout": true,
-  "last_updated": "2026-12-23T19:13:40.406773+00:00",
+  "last_updated": "2026-12-24T01:36:42.798908+00:00",
   "sector_relative_strength": 23.1
  },
  {
@@ -1591,8 +1591,8 @@
    "Rich valuation (PE 66)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:59.403242+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:36:58.732584+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "BELRISE",
@@ -1648,7 +1648,7 @@
    "Overbought (RSI > 75)"
   ],
   "is_breakout": true,
-  "last_updated": "2026-12-23T19:13:41.982872+00:00",
+  "last_updated": "2026-12-24T01:36:44.537894+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -1704,7 +1704,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:57.711344+00:00",
+  "last_updated": "2026-12-24T01:36:57.182679+00:00",
   "sector_relative_strength": 23.1
  },
  {
@@ -1762,7 +1762,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:57.352092+00:00",
+  "last_updated": "2026-12-24T01:36:56.817380+00:00",
   "sector_relative_strength": 3.3
  },
  {
@@ -1818,7 +1818,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:04.662838+00:00",
+  "last_updated": "2026-12-24T01:37:03.051815+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -1877,7 +1877,7 @@
    "Overbought (RSI > 75)"
   ],
   "is_breakout": true,
-  "last_updated": "2026-12-23T19:13:53.340021+00:00",
+  "last_updated": "2026-12-24T01:36:53.481173+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -1933,8 +1933,8 @@
    "Elevated leverage"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:58.517256+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:57.889341+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "SUNPHARMA",
@@ -1992,7 +1992,7 @@
    "Declining earnings"
   ],
   "is_breakout": true,
-  "last_updated": "2026-12-23T19:14:05.625721+00:00",
+  "last_updated": "2026-12-24T01:37:03.722241+00:00",
   "sector_relative_strength": 23.1
  },
  {
@@ -2050,7 +2050,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:47.628828+00:00",
+  "last_updated": "2026-12-24T01:36:48.924653+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -2107,7 +2107,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:53.709276+00:00",
+  "last_updated": "2026-12-24T01:36:53.824936+00:00",
   "sector_relative_strength": -3.6
  },
  {
@@ -2164,7 +2164,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:57.026991+00:00",
+  "last_updated": "2026-12-24T01:36:56.674300+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -2221,7 +2221,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:52.843972+00:00",
+  "last_updated": "2026-12-24T01:36:53.136267+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -2277,7 +2277,7 @@
    "Rich valuation (PE 337)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:00.408639+00:00",
+  "last_updated": "2026-12-24T01:36:59.373428+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -2334,7 +2334,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:42.941336+00:00",
+  "last_updated": "2026-12-24T01:36:45.209079+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -2390,7 +2390,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:47.630173+00:00",
+  "last_updated": "2026-12-24T01:36:48.866166+00:00",
   "sector_relative_strength": 23.1
  },
  {
@@ -2445,7 +2445,7 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:57.378680+00:00",
+  "last_updated": "2026-12-24T01:36:56.924407+00:00",
   "sector_relative_strength": 23.1
  },
  {
@@ -2502,7 +2502,7 @@
    "Rich valuation (PE 126)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:03.939348+00:00",
+  "last_updated": "2026-12-24T01:37:02.448755+00:00",
   "sector_relative_strength": 23.1
  },
  {
@@ -2558,7 +2558,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:45.093657+00:00",
+  "last_updated": "2026-12-24T01:36:47.013463+00:00",
   "sector_relative_strength": 3.3
  },
  {
@@ -2614,7 +2614,7 @@
    "Rich valuation (PE 78)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:41.989526+00:00",
+  "last_updated": "2026-12-24T01:36:44.319067+00:00",
   "sector_relative_strength": 3.3
  },
  {
@@ -2671,7 +2671,7 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:48.406808+00:00",
+  "last_updated": "2026-12-24T01:36:49.574302+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -2729,7 +2729,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:06.913877+00:00",
+  "last_updated": "2026-12-24T01:37:05.127020+00:00",
   "sector_relative_strength": 3.3
  },
  {
@@ -2786,7 +2786,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:56.322312+00:00",
+  "last_updated": "2026-12-24T01:36:56.018032+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -2842,8 +2842,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:50.679481+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:51.366648+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "MARICO",
@@ -2899,7 +2899,7 @@
    "Rich valuation (PE 62)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:57.836118+00:00",
+  "last_updated": "2026-12-24T01:36:57.246249+00:00",
   "sector_relative_strength": 0.0
  },
  {
@@ -2957,7 +2957,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:10.005765+00:00",
+  "last_updated": "2026-12-24T01:37:07.969990+00:00",
   "sector_relative_strength": 3.3
  },
  {
@@ -3012,7 +3012,7 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:10.237230+00:00",
+  "last_updated": "2026-12-24T01:37:08.073638+00:00",
   "sector_relative_strength": 23.1
  },
  {
@@ -3068,7 +3068,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:55.581680+00:00",
+  "last_updated": "2026-12-24T01:36:55.424903+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -3121,7 +3121,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:40.457509+00:00",
+  "last_updated": "2026-12-24T01:36:42.903897+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -3177,8 +3177,8 @@
    "Rich valuation (PE 107)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:38.910502+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:36:41.602653+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "GRANULES",
@@ -3233,7 +3233,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:49.821108+00:00",
+  "last_updated": "2026-12-24T01:36:50.647896+00:00",
   "sector_relative_strength": 23.1
  },
  {
@@ -3288,8 +3288,8 @@
    "Elevated leverage"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:02.260248+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:37:01.010315+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "PTCIL",
@@ -3344,7 +3344,7 @@
    "Rich valuation (PE 272)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:02.662857+00:00",
+  "last_updated": "2026-12-24T01:37:01.339564+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -3400,7 +3400,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:38.818230+00:00",
+  "last_updated": "2026-12-24T01:36:41.603685+00:00",
   "sector_relative_strength": -3.6
  },
  {
@@ -3456,8 +3456,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:55.220293+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:36:55.134455+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "INDUSINDBK",
@@ -3510,8 +3510,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:53.135228+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:53.330183+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "ITCHOTELS",
@@ -3567,7 +3567,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:54.151031+00:00",
+  "last_updated": "2026-12-24T01:36:54.207234+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -3623,7 +3623,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:48.803086+00:00",
+  "last_updated": "2026-12-24T01:36:49.872387+00:00",
   "sector_relative_strength": -10.9
  },
  {
@@ -3677,8 +3677,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:51.974590+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:52.384815+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "DIVISLAB",
@@ -3714,14 +3714,14 @@
    "\u2713 accumulation (A/D)",
    "\u2713 RSI healthy (69)",
    "\u2717 MACD positive",
-   "\u2717 PE 102",
+   "\u2717 PE 99",
    "\u2713 earnings growth 64%",
    "\u2713 revenue growth 35%",
    "\u2713 D/E 0",
    "\u2713 ROE 20%"
   ],
   "technical_summary": "Strong Uptrend, RSI 69, ADX 47, MACD hist -78.68, vol 0.7x avg, patterns: Bullish Marubozu",
-  "fundamental_summary": "PE 101.68863, PEG 10.46, ROE 20%, D/E 0.033, rev growth 35%",
+  "fundamental_summary": "PE 99.13839, PEG 10.46, ROE 20%, D/E 0.033, rev growth 35%",
   "investment_thesis": "Strong Uptrend; price 12924.0 vs 50EMA 11381.7 / 200EMA 8970.5. Fundamentals score 63/100 (ROE 20%, earnings growth 64%). Constructive but awaiting fuller confirmation.",
   "key_strengths": [
    "High ROE (20%)",
@@ -3731,10 +3731,10 @@
    "Accumulation pattern (A/D rising)"
   ],
   "key_risks": [
-   "Rich valuation (PE 102)"
+   "Rich valuation (PE 99)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:46.585189+00:00",
+  "last_updated": "2026-12-24T01:36:48.147585+00:00",
   "sector_relative_strength": 23.1
  },
  {
@@ -3792,7 +3792,7 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:57.873066+00:00",
+  "last_updated": "2026-12-24T01:36:57.408897+00:00",
   "sector_relative_strength": 23.1
  },
  {
@@ -3848,8 +3848,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:39.591004+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:42.265833+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "ENRIN",
@@ -3906,7 +3906,7 @@
    "Rich valuation (PE 68)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:47.810837+00:00",
+  "last_updated": "2026-12-24T01:36:49.097991+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -3961,8 +3961,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:41.957404+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:44.310861+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "GLAND",
@@ -4016,7 +4016,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:49.152707+00:00",
+  "last_updated": "2026-12-24T01:36:50.094443+00:00",
   "sector_relative_strength": 23.1
  },
  {
@@ -4069,7 +4069,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:08.819814+00:00",
+  "last_updated": "2026-12-24T01:37:06.731300+00:00",
   "sector_relative_strength": 3.3
  },
  {
@@ -4125,7 +4125,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:42.685782+00:00",
+  "last_updated": "2026-12-24T01:36:44.946362+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -4182,7 +4182,7 @@
    "Rich valuation (PE 116)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:56.555067+00:00",
+  "last_updated": "2026-12-24T01:36:56.160129+00:00",
   "sector_relative_strength": 23.1
  },
  {
@@ -4237,7 +4237,7 @@
    "Rich valuation (PE 61)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:45.418996+00:00",
+  "last_updated": "2026-12-24T01:36:47.302858+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -4292,7 +4292,7 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:42.318829+00:00",
+  "last_updated": "2026-12-24T01:36:44.646537+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -4350,7 +4350,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:41.973248+00:00",
+  "last_updated": "2026-12-24T01:36:44.404120+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -4407,8 +4407,8 @@
    "Rich valuation (PE 85)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:38.403921+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:36:41.281213+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "ZENTEC",
@@ -4462,7 +4462,7 @@
    "Rich valuation (PE 84)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:10.206525+00:00",
+  "last_updated": "2026-12-24T01:37:07.926364+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -4518,7 +4518,7 @@
    "Rich valuation (PE 84)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:04.040934+00:00",
+  "last_updated": "2026-12-24T01:37:02.536842+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -4574,7 +4574,7 @@
    "Rich valuation (PE 83)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:05.285810+00:00",
+  "last_updated": "2026-12-24T01:37:03.408686+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -4627,8 +4627,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:56.891066+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:56.431276+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "SYRMA",
@@ -4683,7 +4683,7 @@
    "Rich valuation (PE 78)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:06.143539+00:00",
+  "last_updated": "2026-12-24T01:37:04.689943+00:00",
   "sector_relative_strength": 3.3
  },
  {
@@ -4739,8 +4739,8 @@
    "Elevated leverage"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:41.470043+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:43.961122+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "AXISBANK",
@@ -4794,8 +4794,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:40.928907+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:43.673756+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "VIJAYA",
@@ -4850,7 +4850,7 @@
    "Rich valuation (PE 78)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:09.223922+00:00",
+  "last_updated": "2026-12-24T01:37:07.161647+00:00",
   "sector_relative_strength": 23.1
  },
  {
@@ -4904,8 +4904,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:01.941572+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:37:00.753944+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "CYIENT",
@@ -4959,7 +4959,7 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:45.992250+00:00",
+  "last_updated": "2026-12-24T01:36:47.639641+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -5017,7 +5017,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:59.819803+00:00",
+  "last_updated": "2026-12-24T01:36:58.992267+00:00",
   "sector_relative_strength": 23.1
  },
  {
@@ -5073,8 +5073,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:50.522650+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:51.312443+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "EIHOTEL",
@@ -5130,7 +5130,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:47.141258+00:00",
+  "last_updated": "2026-12-24T01:36:48.565717+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -5188,7 +5188,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:50.474289+00:00",
+  "last_updated": "2026-12-24T01:36:51.151298+00:00",
   "sector_relative_strength": 3.3
  },
  {
@@ -5242,7 +5242,7 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:57.846680+00:00",
+  "last_updated": "2026-12-24T01:36:57.326234+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -5300,7 +5300,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:58.905179+00:00",
+  "last_updated": "2026-12-24T01:36:58.087507+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -5358,7 +5358,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:55.828815+00:00",
+  "last_updated": "2026-12-24T01:36:55.687706+00:00",
   "sector_relative_strength": 3.3
  },
  {
@@ -5413,7 +5413,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:40.122361+00:00",
+  "last_updated": "2026-12-24T01:36:42.621573+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -5469,7 +5469,7 @@
    "Rich valuation (PE 775)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:47.838944+00:00",
+  "last_updated": "2026-12-24T01:36:49.218663+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -5528,7 +5528,7 @@
    "Declining earnings"
   ],
   "is_breakout": true,
-  "last_updated": "2026-12-23T19:13:46.235282+00:00",
+  "last_updated": "2026-12-24T01:36:47.918938+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -5583,8 +5583,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:04.295164+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:37:02.761620+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "NEULANDLAB",
@@ -5640,7 +5640,7 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:59.683314+00:00",
+  "last_updated": "2026-12-24T01:36:58.806759+00:00",
   "sector_relative_strength": 23.1
  },
  {
@@ -5694,7 +5694,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:02.796635+00:00",
+  "last_updated": "2026-12-24T01:37:01.392535+00:00",
   "sector_relative_strength": -12.6
  },
  {
@@ -5747,7 +5747,7 @@
    "Rich valuation (PE 88)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:03.633043+00:00",
+  "last_updated": "2026-12-24T01:37:02.030952+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -5791,7 +5791,7 @@
    "\u2713 ROE 27%"
   ],
   "technical_summary": "Sideways, RSI 51, ADX 27, MACD hist -20.64, vol 2.7x avg, patterns: Doji",
-  "fundamental_summary": "PE 90.11252, PEG 0.97, ROE 27%, D/E 29.486, rev growth 22%",
+  "fundamental_summary": "PE 90.39221, PEG 0.97, ROE 27%, D/E 29.486, rev growth 22%",
   "investment_thesis": "Sideways; price 3225.2 vs 50EMA 3141.5 / 200EMA 3150.0. Fundamentals score 84/100 (ROE 27%, earnings growth 23%). Constructive but awaiting fuller confirmation.",
   "key_strengths": [
    "High ROE (27%)",
@@ -5802,7 +5802,7 @@
    "Rich valuation (PE 90)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:08.015196+00:00",
+  "last_updated": "2026-12-24T01:37:06.114708+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -5859,8 +5859,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:44.471848+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:46.402645+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "PERSISTENT",
@@ -5915,7 +5915,7 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:01.250848+00:00",
+  "last_updated": "2026-12-24T01:37:00.246305+00:00",
   "sector_relative_strength": 3.3
  },
  {
@@ -5971,7 +5971,7 @@
    "Rich valuation (PE 159)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:56.651482+00:00",
+  "last_updated": "2026-12-24T01:36:56.284397+00:00",
   "sector_relative_strength": 23.1
  },
  {
@@ -6024,7 +6024,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:57.227806+00:00",
+  "last_updated": "2026-12-24T01:36:56.774383+00:00",
   "sector_relative_strength": 0.0
  },
  {
@@ -6082,7 +6082,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:08.776315+00:00",
+  "last_updated": "2026-12-24T01:37:06.637367+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -6140,7 +6140,7 @@
    "Declining earnings"
   ],
   "is_breakout": true,
-  "last_updated": "2026-12-23T19:13:47.037222+00:00",
+  "last_updated": "2026-12-24T01:36:48.243062+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -6199,7 +6199,7 @@
    "Declining earnings"
   ],
   "is_breakout": true,
-  "last_updated": "2026-12-23T19:13:49.192351+00:00",
+  "last_updated": "2026-12-24T01:36:50.186745+00:00",
   "sector_relative_strength": 23.1
  },
  {
@@ -6255,7 +6255,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:50.883571+00:00",
+  "last_updated": "2026-12-24T01:36:51.516431+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -6307,7 +6307,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:02.365473+00:00",
+  "last_updated": "2026-12-24T01:37:01.108454+00:00",
   "sector_relative_strength": 23.1
  },
  {
@@ -6363,7 +6363,7 @@
    "Death cross"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:48.038643+00:00",
+  "last_updated": "2026-12-24T01:36:49.199856+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -6419,8 +6419,8 @@
    "Rich valuation (PE 91)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:48.444489+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:36:49.517890+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "WELCORP",
@@ -6474,8 +6474,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:09.578410+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:37:07.515361+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "ANTHEM",
@@ -6530,7 +6530,7 @@
    "Rich valuation (PE 97)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:39.594692+00:00",
+  "last_updated": "2026-12-24T01:36:42.187840+00:00",
   "sector_relative_strength": 23.1
  },
  {
@@ -6586,8 +6586,8 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:00.914599+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:37:00.015500+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "SJVN",
@@ -6642,7 +6642,7 @@
    "Elevated leverage"
   ],
   "is_breakout": true,
-  "last_updated": "2026-12-23T19:14:05.110741+00:00",
+  "last_updated": "2026-12-24T01:37:03.248466+00:00",
   "sector_relative_strength": -10.9
  },
  {
@@ -6701,7 +6701,7 @@
    "Death cross"
   ],
   "is_breakout": true,
-  "last_updated": "2026-12-23T19:14:02.208347+00:00",
+  "last_updated": "2026-12-24T01:37:00.917663+00:00",
   "sector_relative_strength": 23.1
  },
  {
@@ -6756,7 +6756,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:58.678884+00:00",
+  "last_updated": "2026-12-24T01:36:57.782937+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -6812,7 +6812,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:39.697999+00:00",
+  "last_updated": "2026-12-24T01:36:42.312892+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -6867,7 +6867,7 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:54.139579+00:00",
+  "last_updated": "2026-12-24T01:36:54.193064+00:00",
   "sector_relative_strength": 0.0
  },
  {
@@ -6924,7 +6924,7 @@
    "Rich valuation (PE 327)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:45.975242+00:00",
+  "last_updated": "2026-12-24T01:36:47.621528+00:00",
   "sector_relative_strength": 0.0
  },
  {
@@ -6980,7 +6980,7 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:08.013940+00:00",
+  "last_updated": "2026-12-24T01:37:06.019572+00:00",
   "sector_relative_strength": 23.1
  },
  {
@@ -7037,8 +7037,8 @@
    "Elevated leverage"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:44.639775+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:46.663283+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "DLF",
@@ -7092,7 +7092,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:46.731167+00:00",
+  "last_updated": "2026-12-24T01:36:48.254450+00:00",
   "sector_relative_strength": 1.4
  },
  {
@@ -7148,7 +7148,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:42.388214+00:00",
+  "last_updated": "2026-12-24T01:36:44.737287+00:00",
   "sector_relative_strength": -12.6
  },
  {
@@ -7206,7 +7206,7 @@
    "Rich valuation (PE 62)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:42.814293+00:00",
+  "last_updated": "2026-12-24T01:36:45.084585+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -7262,7 +7262,7 @@
    "Rich valuation (PE 120)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:58.844480+00:00",
+  "last_updated": "2026-12-24T01:36:58.085838+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -7316,7 +7316,7 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:59.098289+00:00",
+  "last_updated": "2026-12-24T01:36:58.439451+00:00",
   "sector_relative_strength": 23.1
  },
  {
@@ -7371,7 +7371,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:03.253332+00:00",
+  "last_updated": "2026-12-24T01:37:01.823894+00:00",
   "sector_relative_strength": 3.3
  },
  {
@@ -7426,7 +7426,7 @@
    "Rich valuation (PE 125)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:38.788699+00:00",
+  "last_updated": "2026-12-24T01:36:41.584564+00:00",
   "sector_relative_strength": -3.6
  },
  {
@@ -7480,7 +7480,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:40.022672+00:00",
+  "last_updated": "2026-12-24T01:36:42.530497+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -7535,8 +7535,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:04.724068+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:37:03.103151+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "MEESHO",
@@ -7587,7 +7587,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:58.182653+00:00",
+  "last_updated": "2026-12-24T01:36:57.559967+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -7642,7 +7642,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:56.498435+00:00",
+  "last_updated": "2026-12-24T01:36:56.108412+00:00",
   "sector_relative_strength": 23.1
  },
  {
@@ -7699,8 +7699,8 @@
    "Rich valuation (PE 78)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:05.164289+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:37:03.385291+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "CPPLUS",
@@ -7756,7 +7756,7 @@
    "Rich valuation (PE 88)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:45.534410+00:00",
+  "last_updated": "2026-12-24T01:36:47.275651+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -7809,7 +7809,7 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:58.303193+00:00",
+  "last_updated": "2026-12-24T01:36:57.704551+00:00",
   "sector_relative_strength": -10.9
  },
  {
@@ -7864,7 +7864,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:09.628988+00:00",
+  "last_updated": "2026-12-24T01:37:07.518847+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -7918,8 +7918,8 @@
    "Elevated leverage"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:37.761581+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:40.682200+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "GRAPHITE",
@@ -7974,7 +7974,7 @@
    "Rich valuation (PE 67)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:50.272763+00:00",
+  "last_updated": "2026-12-24T01:36:50.739036+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -8027,8 +8027,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:08.464438+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:37:06.626148+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "SIEMENS",
@@ -8080,7 +8080,7 @@
    "Rich valuation (PE 91)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:04.810777+00:00",
+  "last_updated": "2026-12-24T01:37:03.249510+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -8135,7 +8135,7 @@
    "Rich valuation (PE 61)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:40.009734+00:00",
+  "last_updated": "2026-12-24T01:36:42.495011+00:00",
   "sector_relative_strength": 23.1
  },
  {
@@ -8188,8 +8188,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:57.593280+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:57.105302+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "TITAN",
@@ -8244,7 +8244,7 @@
    "Rich valuation (PE 61)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:07.622460+00:00",
+  "last_updated": "2026-12-24T01:37:05.857635+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -8299,7 +8299,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:51.395703+00:00",
+  "last_updated": "2026-12-24T01:36:51.870264+00:00",
   "sector_relative_strength": 0.0
  },
  {
@@ -8354,7 +8354,7 @@
    "Rich valuation (PE 86)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:09.876919+00:00",
+  "last_updated": "2026-12-24T01:37:07.717292+00:00",
   "sector_relative_strength": 23.1
  },
  {
@@ -8411,7 +8411,7 @@
    "Rich valuation (PE 68)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:06.401717+00:00",
+  "last_updated": "2026-12-24T01:37:04.753670+00:00",
   "sector_relative_strength": 0.0
  },
  {
@@ -8468,8 +8468,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:08.478079+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:37:06.467977+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "360ONE",
@@ -8525,8 +8525,8 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:37.712720+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:40.701611+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "DEEPAKFERT",
@@ -8581,8 +8581,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:46.414388+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:36:47.947289+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "GILLETTE",
@@ -8636,7 +8636,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:49.000769+00:00",
+  "last_updated": "2026-12-24T01:36:50.216436+00:00",
   "sector_relative_strength": 0.0
  },
  {
@@ -8694,8 +8694,8 @@
    "Rich valuation (PE 75)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:39.689319+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:36:42.231730+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "TECHNOE",
@@ -8748,7 +8748,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:07.105614+00:00",
+  "last_updated": "2026-12-24T01:37:05.319532+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -8804,7 +8804,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:41.523867+00:00",
+  "last_updated": "2026-12-24T01:36:44.009125+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -8861,8 +8861,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:43.902171+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:45.948085+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "AZAD",
@@ -8917,7 +8917,7 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:41.065106+00:00",
+  "last_updated": "2026-12-24T01:36:43.651138+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -8974,7 +8974,7 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:44.835669+00:00",
+  "last_updated": "2026-12-24T01:36:46.605334+00:00",
   "sector_relative_strength": 23.1
  },
  {
@@ -9029,7 +9029,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:49.344474+00:00",
+  "last_updated": "2026-12-24T01:36:50.181555+00:00",
   "sector_relative_strength": 23.1
  },
  {
@@ -9083,7 +9083,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:59.738479+00:00",
+  "last_updated": "2026-12-24T01:36:59.089114+00:00",
   "sector_relative_strength": -10.9
  },
  {
@@ -9137,8 +9137,8 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:45.626672+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:36:47.291035+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "GVT&D",
@@ -9193,7 +9193,7 @@
    "Rich valuation (PE 73)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:50.181387+00:00",
+  "last_updated": "2026-12-24T01:36:50.977798+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -9248,7 +9248,7 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:56.238208+00:00",
+  "last_updated": "2026-12-24T01:36:55.966131+00:00",
   "sector_relative_strength": 3.3
  },
  {
@@ -9301,7 +9301,7 @@
    "Rich valuation (PE 63)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:01.592428+00:00",
+  "last_updated": "2026-12-24T01:37:00.353146+00:00",
   "sector_relative_strength": 1.4
  },
  {
@@ -9359,7 +9359,7 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:45.095450+00:00",
+  "last_updated": "2026-12-24T01:36:47.039149+00:00",
   "sector_relative_strength": 23.1
  },
  {
@@ -9415,7 +9415,7 @@
    "Rich valuation (PE 509)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:02.702095+00:00",
+  "last_updated": "2026-12-24T01:37:01.406962+00:00",
   "sector_relative_strength": 0.0
  },
  {
@@ -9469,7 +9469,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:45.907498+00:00",
+  "last_updated": "2026-12-24T01:36:47.474239+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -9523,7 +9523,7 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:58.731258+00:00",
+  "last_updated": "2026-12-24T01:36:58.047645+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -9577,7 +9577,7 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:47.415633+00:00",
+  "last_updated": "2026-12-24T01:36:48.863785+00:00",
   "sector_relative_strength": 0.0
  },
  {
@@ -9634,7 +9634,7 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:55.463372+00:00",
+  "last_updated": "2026-12-24T01:36:55.285566+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -9689,8 +9689,8 @@
    "Rich valuation (PE 61)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:01.668930+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:37:00.559757+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "RBLBANK",
@@ -9742,8 +9742,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:03.070989+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:37:01.717150+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "YESBANK",
@@ -9796,8 +9796,8 @@
    "Death cross"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:09.984977+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:37:07.829057+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "AVANTIFEED",
@@ -9850,7 +9850,7 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:40.763702+00:00",
+  "last_updated": "2026-12-24T01:36:43.648406+00:00",
   "sector_relative_strength": 0.0
  },
  {
@@ -9905,7 +9905,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:41.186755+00:00",
+  "last_updated": "2026-12-24T01:36:43.744702+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -9961,7 +9961,7 @@
    "Rich valuation (PE 70)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:59.593020+00:00",
+  "last_updated": "2026-12-24T01:36:58.788905+00:00",
   "sector_relative_strength": 3.3
  },
  {
@@ -10018,7 +10018,7 @@
    "Rich valuation (PE 114)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:02.312090+00:00",
+  "last_updated": "2026-12-24T01:37:01.073118+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -10070,8 +10070,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:53.084744+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:53.273713+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "TATAELXSI",
@@ -10125,7 +10125,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:06.499176+00:00",
+  "last_updated": "2026-12-24T01:37:04.801013+00:00",
   "sector_relative_strength": 3.3
  },
  {
@@ -10179,7 +10179,7 @@
    "Rich valuation (PE 105)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:38.087329+00:00",
+  "last_updated": "2026-12-24T01:36:40.960361+00:00",
   "sector_relative_strength": 0.0
  },
  {
@@ -10234,7 +10234,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:39.162579+00:00",
+  "last_updated": "2026-12-24T01:36:41.934450+00:00",
   "sector_relative_strength": 23.1
  },
  {
@@ -10291,7 +10291,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:46.993769+00:00",
+  "last_updated": "2026-12-24T01:36:48.514010+00:00",
   "sector_relative_strength": 3.3
  },
  {
@@ -10345,7 +10345,7 @@
    "Elevated leverage"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:53.082942+00:00",
+  "last_updated": "2026-12-24T01:36:53.294992+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -10400,7 +10400,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:50.817618+00:00",
+  "last_updated": "2026-12-24T01:36:51.515413+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -10453,7 +10453,7 @@
    "Rich valuation (PE 101)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:37.759272+00:00",
+  "last_updated": "2026-12-24T01:36:40.724141+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -10506,8 +10506,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:48.247012+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:49.475315+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "TATACAP",
@@ -10562,8 +10562,8 @@
    "Elevated leverage"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:06.267298+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:37:04.474985+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "BAJAJHLDNG",
@@ -10617,8 +10617,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:41.395627+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:43.961918+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "IDFCFIRSTB",
@@ -10669,8 +10669,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:52.339611+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:52.652834+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "SAGILITY",
@@ -10724,7 +10724,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:03.776799+00:00",
+  "last_updated": "2026-12-24T01:37:02.306512+00:00",
   "sector_relative_strength": 23.1
  },
  {
@@ -10779,7 +10779,7 @@
    "Rich valuation (PE 190)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:46.528655+00:00",
+  "last_updated": "2026-12-24T01:36:47.946627+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -10834,7 +10834,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:53.653747+00:00",
+  "last_updated": "2026-12-24T01:36:53.815884+00:00",
   "sector_relative_strength": 23.1
  },
  {
@@ -10890,7 +10890,7 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:42.533485+00:00",
+  "last_updated": "2026-12-24T01:36:44.731650+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -10945,7 +10945,7 @@
    "Rich valuation (PE 127)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:01.070061+00:00",
+  "last_updated": "2026-12-24T01:37:00.004145+00:00",
   "sector_relative_strength": 3.3
  },
  {
@@ -11002,7 +11002,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:44.967002+00:00",
+  "last_updated": "2026-12-24T01:36:46.933336+00:00",
   "sector_relative_strength": -3.6
  },
  {
@@ -11058,7 +11058,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:00.558397+00:00",
+  "last_updated": "2026-12-24T01:36:59.672959+00:00",
   "sector_relative_strength": 3.3
  },
  {
@@ -11116,8 +11116,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:08.871791+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:37:06.852827+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "ABBOTINDIA",
@@ -11173,7 +11173,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:37.781679+00:00",
+  "last_updated": "2026-12-24T01:36:40.737920+00:00",
   "sector_relative_strength": 23.1
  },
  {
@@ -11228,7 +11228,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:56.176506+00:00",
+  "last_updated": "2026-12-24T01:36:55.996570+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -11283,7 +11283,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:09.819764+00:00",
+  "last_updated": "2026-12-24T01:37:07.735058+00:00",
   "sector_relative_strength": 3.3
  },
  {
@@ -11341,8 +11341,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:59.070775+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:36:58.448132+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "CHENNPETRO",
@@ -11396,7 +11396,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:44.543395+00:00",
+  "last_updated": "2026-12-24T01:36:46.468091+00:00",
   "sector_relative_strength": -3.6
  },
  {
@@ -11451,7 +11451,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:59.247705+00:00",
+  "last_updated": "2026-12-24T01:36:58.391911+00:00",
   "sector_relative_strength": -12.6
  },
  {
@@ -11505,7 +11505,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:00.464051+00:00",
+  "last_updated": "2026-12-24T01:36:59.532520+00:00",
   "sector_relative_strength": 1.4
  },
  {
@@ -11559,7 +11559,7 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:39.247664+00:00",
+  "last_updated": "2026-12-24T01:36:41.928106+00:00",
   "sector_relative_strength": 23.1
  },
  {
@@ -11613,7 +11613,7 @@
    "Rich valuation (PE 68)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:48.804407+00:00",
+  "last_updated": "2026-12-24T01:36:49.827046+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -11668,7 +11668,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:07.634509+00:00",
+  "last_updated": "2026-12-24T01:37:05.680483+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -11724,7 +11724,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:56.606143+00:00",
+  "last_updated": "2026-12-24T01:36:56.240814+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -11777,7 +11777,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:06.024521+00:00",
+  "last_updated": "2026-12-24T01:37:03.908699+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -11835,7 +11835,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:04.563069+00:00",
+  "last_updated": "2026-12-24T01:37:02.951676+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -11892,7 +11892,7 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:48.491930+00:00",
+  "last_updated": "2026-12-24T01:36:49.684009+00:00",
   "sector_relative_strength": 23.1
  },
  {
@@ -11947,7 +11947,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:08.028102+00:00",
+  "last_updated": "2026-12-24T01:37:06.164783+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -12002,7 +12002,7 @@
    "Elevated leverage"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:08.451991+00:00",
+  "last_updated": "2026-12-24T01:37:06.331331+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -12057,7 +12057,7 @@
    "Rich valuation (PE 73)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:02.864332+00:00",
+  "last_updated": "2026-12-24T01:37:01.509753+00:00",
   "sector_relative_strength": 0.0
  },
  {
@@ -12101,7 +12101,7 @@
    "\u2713 ROE 29%"
   ],
   "technical_summary": "Sideways, RSI 40, ADX 11, MACD hist -3.26, vol 0.5x avg",
-  "fundamental_summary": "PE 58.647278, PEG 1.1, ROE 29%, D/E 0.001, rev growth 86%",
+  "fundamental_summary": "PE 58.9193, PEG 1.1, ROE 29%, D/E 0.001, rev growth 86%",
   "investment_thesis": "Sideways; price 611.0 vs 50EMA 661.1 / 200EMA 609.2. Fundamentals score 89/100 (ROE 29%, earnings growth 106%). Mixed signals; no edge at current levels.",
   "key_strengths": [
    "High ROE (29%)",
@@ -12113,7 +12113,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:07.219829+00:00",
+  "last_updated": "2026-12-24T01:37:05.321100+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -12164,7 +12164,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:38.092116+00:00",
+  "last_updated": "2026-12-24T01:36:41.040889+00:00",
   "sector_relative_strength": 1.4
  },
  {
@@ -12219,7 +12219,7 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:51.255722+00:00",
+  "last_updated": "2026-12-24T01:36:51.817170+00:00",
   "sector_relative_strength": -3.6
  },
  {
@@ -12273,8 +12273,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:54.335518+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:54.427111+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "NESTLEIND",
@@ -12330,7 +12330,7 @@
    "Death cross"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:59.521554+00:00",
+  "last_updated": "2026-12-24T01:36:58.765130+00:00",
   "sector_relative_strength": 0.0
  },
  {
@@ -12384,8 +12384,8 @@
    "Elevated leverage"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:00.256451+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:59.367419+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "CAMS",
@@ -12439,7 +12439,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:43.393690+00:00",
+  "last_updated": "2026-12-24T01:36:45.516939+00:00",
   "sector_relative_strength": 3.3
  },
  {
@@ -12494,8 +12494,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:00.343986+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:36:59.405009+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "SRF",
@@ -12550,7 +12550,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:05.230542+00:00",
+  "last_updated": "2026-12-24T01:37:03.532245+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -12606,8 +12606,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:46.323422+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:36:47.931314+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "GRSE",
@@ -12660,7 +12660,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:50.111057+00:00",
+  "last_updated": "2026-12-24T01:36:50.946250+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -12715,7 +12715,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:56.649658+00:00",
+  "last_updated": "2026-12-24T01:36:56.331522+00:00",
   "sector_relative_strength": 3.3
  },
  {
@@ -12769,7 +12769,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:38.552669+00:00",
+  "last_updated": "2026-12-24T01:36:41.353551+00:00",
   "sector_relative_strength": -10.9
  },
  {
@@ -12826,8 +12826,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:54.541551+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:36:54.564274+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "IEX",
@@ -12880,8 +12880,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:52.340872+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:52.743822+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "JSL",
@@ -12937,8 +12937,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:54.881201+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:36:54.909425+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "NTPC",
@@ -12991,7 +12991,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:00.168824+00:00",
+  "last_updated": "2026-12-24T01:36:59.355639+00:00",
   "sector_relative_strength": -10.9
  },
  {
@@ -13048,7 +13048,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:38.881232+00:00",
+  "last_updated": "2026-12-24T01:36:41.679677+00:00",
   "sector_relative_strength": -12.6
  },
  {
@@ -13108,7 +13108,7 @@
    "Declining earnings"
   ],
   "is_breakout": true,
-  "last_updated": "2026-12-23T19:13:42.737470+00:00",
+  "last_updated": "2026-12-24T01:36:45.002904+00:00",
   "sector_relative_strength": 23.1
  },
  {
@@ -13160,8 +13160,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:45.833629+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:47.602867+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "ADANIPORTS",
@@ -13213,7 +13213,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:38.561301+00:00",
+  "last_updated": "2026-12-24T01:36:41.423994+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -13269,8 +13269,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:40.382649+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:36:42.811331+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "SHRIRAMFIN",
@@ -13325,8 +13325,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:04.765992+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:37:03.102159+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "HINDZINC",
@@ -13382,8 +13382,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:51.350298+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:36:51.825840+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "KAJARIACER",
@@ -13438,7 +13438,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:55.529422+00:00",
+  "last_updated": "2026-12-24T01:36:55.376760+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -13492,7 +13492,7 @@
    "Death cross"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:03.192899+00:00",
+  "last_updated": "2026-12-24T01:37:01.610014+00:00",
   "sector_relative_strength": 23.1
  },
  {
@@ -13544,7 +13544,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:44.602953+00:00",
+  "last_updated": "2026-12-24T01:36:46.588146+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -13599,7 +13599,7 @@
    "Rich valuation (PE 147)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:55.912289+00:00",
+  "last_updated": "2026-12-24T01:36:55.684704+00:00",
   "sector_relative_strength": 23.1
  },
  {
@@ -13643,7 +13643,7 @@
    "\u2717 ROE 12%"
   ],
   "technical_summary": "Sideways, RSI 43, ADX 12, MACD hist -0.88, vol 1.0x avg, patterns: Doji",
-  "fundamental_summary": "PE 34.718857, PEG 0.86, ROE 12%, D/E 330.058, rev growth 90%",
+  "fundamental_summary": "PE 34.809196, PEG 0.86, ROE 12%, D/E 330.058, rev growth 90%",
   "investment_thesis": "Sideways; price 398.9 vs 50EMA 408.5 / 200EMA 366.1. Fundamentals score 75/100 (ROE 12%, earnings growth 100%). Deteriorating fundamentals/technicals; capital better deployed elsewhere.",
   "key_strengths": [
    "Strong earnings growth (100%)",
@@ -13653,7 +13653,7 @@
    "Elevated leverage"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:38.159092+00:00",
+  "last_updated": "2026-12-24T01:36:41.062148+00:00",
   "sector_relative_strength": -10.9
  },
  {
@@ -13711,8 +13711,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:39.825268+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:36:42.325496+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "MRPL",
@@ -13765,7 +13765,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:58.732243+00:00",
+  "last_updated": "2026-12-24T01:36:58.077073+00:00",
   "sector_relative_strength": -3.6
  },
  {
@@ -13822,8 +13822,8 @@
    "Death cross"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:02.057086+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:37:00.821272+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "HFCL",
@@ -13878,7 +13878,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:51.045608+00:00",
+  "last_updated": "2026-12-24T01:36:51.628504+00:00",
   "sector_relative_strength": 3.3
  },
  {
@@ -13935,7 +13935,7 @@
    "Elevated leverage"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:06.406366+00:00",
+  "last_updated": "2026-12-24T01:37:04.577665+00:00",
   "sector_relative_strength": -12.6
  },
  {
@@ -13990,8 +13990,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:51.043169+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:36:51.731188+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "POWERGRID",
@@ -14043,7 +14043,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:02.364044+00:00",
+  "last_updated": "2026-12-24T01:37:01.068577+00:00",
   "sector_relative_strength": -10.9
  },
  {
@@ -14099,7 +14099,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:50.892121+00:00",
+  "last_updated": "2026-12-24T01:36:51.514203+00:00",
   "sector_relative_strength": 3.3
  },
  {
@@ -14151,7 +14151,7 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:43.809709+00:00",
+  "last_updated": "2026-12-24T01:36:45.975817+00:00",
   "sector_relative_strength": -3.6
  },
  {
@@ -14202,7 +14202,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:07.685863+00:00",
+  "last_updated": "2026-12-24T01:37:05.960653+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -14258,7 +14258,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:08.415362+00:00",
+  "last_updated": "2026-12-24T01:37:06.319511+00:00",
   "sector_relative_strength": 0.0
  },
  {
@@ -14316,8 +14316,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:41.230442+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:43.851726+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "KARURVYSYA",
@@ -14369,8 +14369,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:55.584844+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:55.473854+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "AUBANK",
@@ -14425,8 +14425,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:40.791344+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:43.175985+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "CENTRALBK",
@@ -14477,8 +14477,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:44.180060+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:46.086474+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "LTM",
@@ -14533,7 +14533,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:57.410351+00:00",
+  "last_updated": "2026-12-24T01:36:56.864333+00:00",
   "sector_relative_strength": 3.3
  },
  {
@@ -14590,7 +14590,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:02.006519+00:00",
+  "last_updated": "2026-12-24T01:37:00.862509+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -14645,7 +14645,7 @@
    "Death cross"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:04.370326+00:00",
+  "last_updated": "2026-12-24T01:37:02.816585+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -14697,8 +14697,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:49.996009+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:36:50.818873+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "PRESTIGE",
@@ -14753,7 +14753,7 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:02.603966+00:00",
+  "last_updated": "2026-12-24T01:37:01.213123+00:00",
   "sector_relative_strength": 1.4
  },
  {
@@ -14807,7 +14807,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:00.871287+00:00",
+  "last_updated": "2026-12-24T01:36:59.915853+00:00",
   "sector_relative_strength": -3.6
  },
  {
@@ -14861,7 +14861,7 @@
    "Rich valuation (PE 83)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:09.453071+00:00",
+  "last_updated": "2026-12-24T01:37:07.350244+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -14914,8 +14914,8 @@
    "Rich valuation (PE 63)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:50.732103+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:51.368580+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "RELIANCE",
@@ -14968,7 +14968,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:03.370559+00:00",
+  "last_updated": "2026-12-24T01:37:01.958377+00:00",
   "sector_relative_strength": -3.6
  },
  {
@@ -15020,8 +15020,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:48.918634+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:49.982867+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "UNITDSPR",
@@ -15076,7 +15076,7 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:08.843703+00:00",
+  "last_updated": "2026-12-24T01:37:06.580218+00:00",
   "sector_relative_strength": 0.0
  },
  {
@@ -15128,7 +15128,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:06.025707+00:00",
+  "last_updated": "2026-12-24T01:37:04.129348+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -15183,7 +15183,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:49.519370+00:00",
+  "last_updated": "2026-12-24T01:36:50.457023+00:00",
   "sector_relative_strength": 0.0
  },
  {
@@ -15240,7 +15240,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:55.976094+00:00",
+  "last_updated": "2026-12-24T01:36:55.819514+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -15294,8 +15294,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:45.682107+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:47.458299+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "ICICIAMC",
@@ -15347,8 +15347,8 @@
    "Death cross"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:51.788633+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:52.290670+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "BALRAMCHIN",
@@ -15401,7 +15401,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:41.577292+00:00",
+  "last_updated": "2026-12-24T01:36:44.063685+00:00",
   "sector_relative_strength": 0.0
  },
  {
@@ -15459,8 +15459,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:51.689928+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:36:52.100704+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "CANBK",
@@ -15513,8 +15513,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:43.453989+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:45.601152+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "SIGNATURE",
@@ -15566,7 +15566,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:04.893683+00:00",
+  "last_updated": "2026-12-24T01:37:03.180094+00:00",
   "sector_relative_strength": 1.4
  },
  {
@@ -15623,7 +15623,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:58.630817+00:00",
+  "last_updated": "2026-12-24T01:36:57.963956+00:00",
   "sector_relative_strength": 3.3
  },
  {
@@ -15680,8 +15680,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:01.810253+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:37:00.655244+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "PREMIERENE",
@@ -15736,7 +15736,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:02.490766+00:00",
+  "last_updated": "2026-12-24T01:37:01.167411+00:00",
   "sector_relative_strength": 3.3
  },
  {
@@ -15792,8 +15792,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:03.897305+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:37:02.449979+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "NLCINDIA",
@@ -15847,7 +15847,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:59.973390+00:00",
+  "last_updated": "2026-12-24T01:36:59.068708+00:00",
   "sector_relative_strength": -10.9
  },
  {
@@ -15887,7 +15887,7 @@
    "\u2713 PE 36"
   ],
   "technical_summary": "Sideways, RSI 45, ADX 14, MACD hist -0.75, vol 1.4x avg",
-  "fundamental_summary": "PE 35.879726, PEG n/a, ROE 0%, D/E n/a, rev growth 0%",
+  "fundamental_summary": "PE 36.089756, PEG n/a, ROE 0%, D/E n/a, rev growth 0%",
   "investment_thesis": "Sideways; price 420.2 vs 50EMA 423.2 / 200EMA 418.1. Fundamentals score 55/100 (ROE 0%, earnings growth 0%). Mixed signals; no edge at current levels.",
   "key_strengths": [
    "None notable"
@@ -15896,7 +15896,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:47.414179+00:00",
+  "last_updated": "2026-12-24T01:36:48.822785+00:00",
   "sector_relative_strength": 10.9
  },
  {
@@ -15953,8 +15953,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:51.186937+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:36:51.646365+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "TENNIND",
@@ -16007,7 +16007,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:07.295953+00:00",
+  "last_updated": "2026-12-24T01:37:05.436910+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -16064,7 +16064,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:00.511778+00:00",
+  "last_updated": "2026-12-24T01:36:59.674111+00:00",
   "sector_relative_strength": -3.6
  },
  {
@@ -16118,8 +16118,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:52.011401+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:52.584829+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "STLTECH",
@@ -16174,7 +16174,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:05.602872+00:00",
+  "last_updated": "2026-12-24T01:37:03.603357+00:00",
   "sector_relative_strength": 3.3
  },
  {
@@ -16231,7 +16231,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:43.643168+00:00",
+  "last_updated": "2026-12-24T01:36:45.678416+00:00",
   "sector_relative_strength": 23.1
  },
  {
@@ -16285,7 +16285,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:47.360916+00:00",
+  "last_updated": "2026-12-24T01:36:48.805072+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -16339,8 +16339,8 @@
    "Elevated leverage"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:52.719596+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:53.003528+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "LTF",
@@ -16395,8 +16395,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:57.124478+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:56.723053+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "RRKABEL",
@@ -16452,7 +16452,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:03.623569+00:00",
+  "last_updated": "2026-12-24T01:37:02.122086+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -16506,8 +16506,8 @@
    "Elevated leverage"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:56.739653+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:56.434276+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "SUPREMEIND",
@@ -16561,7 +16561,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:05.716401+00:00",
+  "last_updated": "2026-12-24T01:37:03.871923+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -16615,7 +16615,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:48.328853+00:00",
+  "last_updated": "2026-12-24T01:36:49.402061+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -16672,7 +16672,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:47.522834+00:00",
+  "last_updated": "2026-12-24T01:36:48.908356+00:00",
   "sector_relative_strength": 3.3
  },
  {
@@ -16717,7 +16717,7 @@
    "\u2713 ROE 40%"
   ],
   "technical_summary": "Downtrend, RSI 34, ADX 24, MACD hist +4.57, vol 1.4x avg",
-  "fundamental_summary": "PE 17.231253, PEG 0.08, ROE 40%, D/E 123.377, rev growth 55%",
+  "fundamental_summary": "PE 17.039219, PEG 0.08, ROE 40%, D/E 123.377, rev growth 55%",
   "investment_thesis": "Downtrend; price 1516.7 vs 50EMA 1665.6 / 200EMA 1673.9. Fundamentals score 86/100 (ROE 40%, earnings growth 78%). Deteriorating fundamentals/technicals; capital better deployed elsewhere.",
   "key_strengths": [
    "High ROE (40%)",
@@ -16728,8 +16728,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:56.977032+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:36:56.517673+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "TATASTEEL",
@@ -16784,8 +16784,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:06.797051+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:37:05.029754+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "JSWINFRA",
@@ -16837,7 +16837,7 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:55.192537+00:00",
+  "last_updated": "2026-12-24T01:36:55.029563+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -16891,8 +16891,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:41.169359+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:43.828472+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "VBL",
@@ -16945,7 +16945,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:09.160470+00:00",
+  "last_updated": "2026-12-24T01:37:06.987867+00:00",
   "sector_relative_strength": 0.0
  },
  {
@@ -16999,8 +16999,8 @@
    "Elevated leverage"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:44.204646+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:46.278712+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "BHARTIHEXA",
@@ -17055,7 +17055,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:42.366658+00:00",
+  "last_updated": "2026-12-24T01:36:44.849158+00:00",
   "sector_relative_strength": -12.6
  },
  {
@@ -17110,8 +17110,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:52.063348+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:52.677660+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "SUNTV",
@@ -17165,7 +17165,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:05.726596+00:00",
+  "last_updated": "2026-12-24T01:37:03.829409+00:00",
   "sector_relative_strength": -12.6
  },
  {
@@ -17220,7 +17220,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:59.402807+00:00",
+  "last_updated": "2026-12-24T01:36:58.849852+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -17277,7 +17277,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:55.797912+00:00",
+  "last_updated": "2026-12-24T01:36:55.675855+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -17331,62 +17331,8 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:59.037525+00:00",
-  "sector_relative_strength": -9.7
- },
- {
-  "symbol": "AAVAS",
-  "company_name": "Aavas Financiers Limited",
-  "sector": "Financial Services",
-  "industry": "Mortgage Finance",
-  "current_price": 1090.2,
-  "technical_score": 4.0,
-  "fundamental_score": 74.0,
-  "momentum_score": 50,
-  "quality_score": 91.0,
-  "risk_score": 53.0,
-  "overall_score": 46.5,
-  "recommendation": "AVOID",
-  "target_price": 1090.2,
-  "upside_percent": 0.0,
-  "stop_loss": 1002.98,
-  "entry_signal": "NO ENTRY",
-  "entry_score": 80.0,
-  "entry_zone_low": 1129.95,
-  "entry_zone_high": 1320.27,
-  "risk_reward": 0.0,
-  "extension_atr": -0.1,
-  "entry_note": "Price is -0.1 ATRs above 20EMA, RSI 47, 1-month move -0%, risk-reward 0.0:1 at current price. Not a buy candidate.",
-  "week52_position": 8.6,
-  "data_quality": "11/12",
-  "data_quality_pct": 92,
-  "score_drivers": [
-   "\u2717 price vs 200EMA",
-   "\u2717 price vs 50EMA",
-   "\u2717 50>200 EMA structure",
-   "\u2717 higher highs & lows",
-   "\u2717 accumulation (A/D)",
-   "\u2717 RSI healthy (47)",
-   "\u2713 MACD positive",
-   "\u2713 PE 13",
-   "\u2713 earnings growth 11%",
-   "\u2713 revenue growth 9%",
-   "\u2717 D/E 305",
-   "\u2713 ROE 14%"
-  ],
-  "technical_summary": "Downtrend, RSI 47, ADX 14, MACD hist +4.08, vol 0.5x avg",
-  "fundamental_summary": "PE 12.56532, PEG 0.74, ROE 14%, D/E 305.373, rev growth 9%",
-  "investment_thesis": "Downtrend; price 1090.2 vs 50EMA 1130.0 / 200EMA 1282.3. Fundamentals score 74/100 (ROE 14%, earnings growth 11%). Deteriorating fundamentals/technicals; capital better deployed elsewhere.",
-  "key_strengths": [
-   "None notable"
-  ],
-  "key_risks": [
-   "Elevated leverage",
-   "Bearish trend structure"
-  ],
-  "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:37.679676+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:58.356853+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "BSOFT",
@@ -17440,7 +17386,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:43.356367+00:00",
+  "last_updated": "2026-12-24T01:36:45.384257+00:00",
   "sector_relative_strength": 3.3
  },
  {
@@ -17494,7 +17440,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:46.114371+00:00",
+  "last_updated": "2026-12-24T01:36:47.818367+00:00",
   "sector_relative_strength": 0.0
  },
  {
@@ -17548,7 +17494,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:59.337680+00:00",
+  "last_updated": "2026-12-24T01:36:58.416446+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -17602,7 +17548,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:06.730787+00:00",
+  "last_updated": "2026-12-24T01:37:05.072349+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -17656,8 +17602,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:49.711937+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:36:50.628039+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "JUBLINGREA",
@@ -17710,8 +17656,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:55.268969+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:36:55.260711+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "SARDAEN",
@@ -17764,8 +17710,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:04.146498+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:37:02.596166+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "IRB",
@@ -17817,7 +17763,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:53.766916+00:00",
+  "last_updated": "2026-12-24T01:36:54.024303+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -17871,7 +17817,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:06.620742+00:00",
+  "last_updated": "2026-12-24T01:37:05.003925+00:00",
   "sector_relative_strength": -10.9
  },
  {
@@ -17925,7 +17871,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:52.891373+00:00",
+  "last_updated": "2026-12-24T01:36:53.185172+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -17980,7 +17926,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:53.283297+00:00",
+  "last_updated": "2026-12-24T01:36:53.598419+00:00",
   "sector_relative_strength": 3.3
  },
  {
@@ -18033,8 +17979,8 @@
    "Elevated leverage"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:01.960981+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:37:00.704531+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "CGPOWER",
@@ -18091,7 +18037,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:44.240857+00:00",
+  "last_updated": "2026-12-24T01:36:46.290879+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -18144,7 +18090,7 @@
    "Elevated leverage"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:38.468012+00:00",
+  "last_updated": "2026-12-24T01:36:41.354669+00:00",
   "sector_relative_strength": -10.9
  },
  {
@@ -18198,7 +18144,7 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:44.146338+00:00",
+  "last_updated": "2026-12-24T01:36:45.961099+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -18250,8 +18196,8 @@
    "Elevated leverage"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:48.041452+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:36:49.255823+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "HUDCO",
@@ -18305,8 +18251,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:51.677160+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:52.146276+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "IKS",
@@ -18362,7 +18308,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:52.739609+00:00",
+  "last_updated": "2026-12-24T01:36:53.004500+00:00",
   "sector_relative_strength": 23.1
  },
  {
@@ -18416,8 +18362,63 @@
    "Rich valuation (PE 268)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:58.204745+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:57.641255+00:00",
+  "sector_relative_strength": -9.9
+ },
+ {
+  "symbol": "AARTIIND",
+  "company_name": "Aarti Industries Limited",
+  "sector": "Basic Materials",
+  "industry": "Specialty Chemicals",
+  "current_price": 437.35,
+  "technical_score": 4.0,
+  "fundamental_score": 75.0,
+  "momentum_score": 50,
+  "quality_score": 63.0,
+  "risk_score": 66.0,
+  "overall_score": 44.8,
+  "recommendation": "HOLD",
+  "target_price": 437.35,
+  "upside_percent": -0.0,
+  "stop_loss": 402.36,
+  "entry_signal": "NO ENTRY",
+  "entry_score": 80.0,
+  "entry_zone_low": 456.43,
+  "entry_zone_high": 510.89,
+  "risk_reward": 0,
+  "extension_atr": -0.8,
+  "entry_note": "Price is -0.8 ATRs above 20EMA, RSI 44, 1-month move -3%, risk-reward 0.0:1 at current price. Not a buy candidate.",
+  "week52_position": 46.9,
+  "data_quality": "12/12",
+  "data_quality_pct": 100,
+  "score_drivers": [
+   "\u2717 price vs 200EMA",
+   "\u2717 price vs 50EMA",
+   "\u2717 50>200 EMA structure",
+   "\u2717 death cross (recent)",
+   "\u2717 higher highs & lows",
+   "\u2717 accumulation (A/D)",
+   "\u2717 RSI healthy (44)",
+   "\u2713 MACD positive",
+   "\u2713 PE 27",
+   "\u2713 earnings growth 60%",
+   "\u2713 revenue growth 75%",
+   "\u2713 D/E 83",
+   "\u2717 ROE 10%"
+  ],
+  "technical_summary": "Downtrend, RSI 44, ADX 11, MACD hist +0.62, vol 0.9x avg",
+  "fundamental_summary": "PE 27.418959, PEG 2.83, ROE 10%, D/E 82.777, rev growth 75%",
+  "investment_thesis": "Downtrend; price 437.4 vs 50EMA 456.4 / 200EMA 459.8. Fundamentals score 75/100 (ROE 10%, earnings growth 60%). Mixed signals; no edge at current levels.",
+  "key_strengths": [
+   "Strong earnings growth (60%)"
+  ],
+  "key_risks": [
+   "Death cross",
+   "Bearish trend structure"
+  ],
+  "is_breakout": false,
+  "last_updated": "2026-12-24T01:36:40.734853+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "CONCORDBIO",
@@ -18471,7 +18472,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:45.312286+00:00",
+  "last_updated": "2026-12-24T01:36:47.156346+00:00",
   "sector_relative_strength": 23.1
  },
  {
@@ -18526,7 +18527,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:01.479744+00:00",
+  "last_updated": "2026-12-24T01:37:00.414042+00:00",
   "sector_relative_strength": 3.3
  },
  {
@@ -18583,7 +18584,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:39.015090+00:00",
+  "last_updated": "2026-12-24T01:36:41.723274+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -18640,7 +18641,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:43.877828+00:00",
+  "last_updated": "2026-12-24T01:36:45.933825+00:00",
   "sector_relative_strength": 0.0
  },
  {
@@ -18694,8 +18695,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:41.540565+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:44.098958+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "MUTHOOTFIN",
@@ -18749,8 +18750,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:59.015792+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:58.303924+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "RAILTEL",
@@ -18804,7 +18805,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:02.970763+00:00",
+  "last_updated": "2026-12-24T01:37:01.565013+00:00",
   "sector_relative_strength": -12.6
  },
  {
@@ -18858,7 +18859,7 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:41.934540+00:00",
+  "last_updated": "2026-12-24T01:36:44.355504+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -18913,7 +18914,7 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:46.947761+00:00",
+  "last_updated": "2026-12-24T01:36:48.467310+00:00",
   "sector_relative_strength": 23.1
  },
  {
@@ -18967,7 +18968,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:45.317434+00:00",
+  "last_updated": "2026-12-24T01:36:47.136715+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -19023,8 +19024,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:52.540617+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:51.914665+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "WAAREEENER",
@@ -19078,7 +19079,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:09.498572+00:00",
+  "last_updated": "2026-12-24T01:37:07.376455+00:00",
   "sector_relative_strength": 3.3
  },
  {
@@ -19133,7 +19134,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:06.215427+00:00",
+  "last_updated": "2026-12-24T01:37:04.651231+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -19187,7 +19188,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:52.694830+00:00",
+  "last_updated": "2026-12-24T01:36:52.959043+00:00",
   "sector_relative_strength": -10.9
  },
  {
@@ -19242,7 +19243,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:57.966992+00:00",
+  "last_updated": "2026-12-24T01:36:57.431865+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -19294,8 +19295,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:08.382837+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:37:06.407236+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "CHOLAHLDNG",
@@ -19350,8 +19351,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:44.596091+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:46.627668+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "BRITANNIA",
@@ -19403,7 +19404,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:43.181305+00:00",
+  "last_updated": "2026-12-24T01:36:45.294167+00:00",
   "sector_relative_strength": 0.0
  },
  {
@@ -19456,7 +19457,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:07.971576+00:00",
+  "last_updated": "2026-12-24T01:37:05.988845+00:00",
   "sector_relative_strength": -10.9
  },
  {
@@ -19511,7 +19512,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:45.155006+00:00",
+  "last_updated": "2026-12-24T01:36:47.044605+00:00",
   "sector_relative_strength": 0.0
  },
  {
@@ -19565,8 +19566,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:40.673638+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:36:43.019967+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "THANGAMAYL",
@@ -19620,7 +19621,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:07.346788+00:00",
+  "last_updated": "2026-12-24T01:37:05.629991+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -19673,7 +19674,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:09.265747+00:00",
+  "last_updated": "2026-12-24T01:37:07.202737+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -19730,8 +19731,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:45.527981+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:47.339153+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "HAVELLS",
@@ -19784,7 +19785,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:50.329866+00:00",
+  "last_updated": "2026-12-24T01:36:51.095329+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -19837,8 +19838,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:53.531656+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:53.850567+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "VEDL",
@@ -19891,8 +19892,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:09.183383+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:37:07.062713+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "CUMMINSIND",
@@ -19949,7 +19950,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:46.025414+00:00",
+  "last_updated": "2026-12-24T01:36:47.623710+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -20005,7 +20006,7 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:08.042413+00:00",
+  "last_updated": "2026-12-24T01:37:06.264956+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -20063,8 +20064,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:38.081372+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:41.033303+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "APTUS",
@@ -20118,8 +20119,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:39.965793+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:42.546419+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "FIVESTAR",
@@ -20173,8 +20174,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:48.249375+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:49.526997+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "NMDC",
@@ -20230,8 +20231,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:00.069548+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:36:59.087987+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "IRCTC",
@@ -20285,7 +20286,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:53.945823+00:00",
+  "last_updated": "2026-12-24T01:36:54.112629+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -20343,8 +20344,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:05.566299+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:37:03.624773+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "SBICARD",
@@ -20398,8 +20399,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:04.229769+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:37:02.581883+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "BPCL",
@@ -20453,7 +20454,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:43.171647+00:00",
+  "last_updated": "2026-12-24T01:36:45.275856+00:00",
   "sector_relative_strength": -3.6
  },
  {
@@ -20497,7 +20498,7 @@
    "\u2713 ROE 12%"
   ],
   "technical_summary": "Downtrend, RSI 54, ADX 17, MACD hist +0.88, vol 1.3x avg, patterns: Bearish Engulfing",
-  "fundamental_summary": "PE 10.942324, PEG 4.13, ROE 12%, D/E 170.679, rev growth 6%",
+  "fundamental_summary": "PE 11.035928, PEG 4.13, ROE 12%, D/E 170.679, rev growth 6%",
   "investment_thesis": "Downtrend; price 129.7 vs 50EMA 130.3 / 200EMA 144.6. Fundamentals score 44/100 (ROE 12%, earnings growth -0%). Mixed signals; no edge at current levels.",
   "key_strengths": [
    "Accumulation pattern (A/D rising)"
@@ -20508,7 +20509,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:44.163601+00:00",
+  "last_updated": "2026-12-24T01:36:46.283802+00:00",
   "sector_relative_strength": -10.9
  },
  {
@@ -20562,8 +20563,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:05.617677+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:37:03.691563+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "M&MFIN",
@@ -20618,8 +20619,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:57.539072+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:57.076652+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "GODREJIND",
@@ -20674,7 +20675,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:49.579880+00:00",
+  "last_updated": "2026-12-24T01:36:50.472753+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -20728,7 +20729,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:53.466424+00:00",
+  "last_updated": "2026-12-24T01:36:53.616553+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -20784,7 +20785,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:09.821959+00:00",
+  "last_updated": "2026-12-24T01:37:07.375223+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -20840,7 +20841,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:43.107800+00:00",
+  "last_updated": "2026-12-24T01:36:45.306167+00:00",
   "sector_relative_strength": 1.4
  },
  {
@@ -20896,8 +20897,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:57.691446+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:57.127769+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "GODFRYPHLP",
@@ -20952,7 +20953,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:49.376330+00:00",
+  "last_updated": "2026-12-24T01:36:50.411319+00:00",
   "sector_relative_strength": 0.0
  },
  {
@@ -21006,7 +21007,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:53.430315+00:00",
+  "last_updated": "2026-12-24T01:36:53.876879+00:00",
   "sector_relative_strength": 3.3
  },
  {
@@ -21060,8 +21061,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:55.065748+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:36:54.897207+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "SBILIFE",
@@ -21113,8 +21114,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:04.368053+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:37:02.719132+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "ASHOKLEY",
@@ -21169,7 +21170,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:40.312590+00:00",
+  "last_updated": "2026-12-24T01:36:42.701665+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -21222,8 +21223,8 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:54.537480+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:36:54.563092+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "SUZLON",
@@ -21277,7 +21278,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:05.882448+00:00",
+  "last_updated": "2026-12-24T01:37:03.884666+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -21331,8 +21332,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:08.845078+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:37:06.873199+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "CANFINHOME",
@@ -21385,8 +21386,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:43.512641+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:45.599580+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "DIXON",
@@ -21442,7 +21443,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:46.584082+00:00",
+  "last_updated": "2026-12-24T01:36:48.218083+00:00",
   "sector_relative_strength": 3.3
  },
  {
@@ -21498,7 +21499,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:49.194443+00:00",
+  "last_updated": "2026-12-24T01:36:50.263691+00:00",
   "sector_relative_strength": -3.6
  },
  {
@@ -21552,7 +21553,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:58.455624+00:00",
+  "last_updated": "2026-12-24T01:36:57.780895+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -21607,7 +21608,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:46.732042+00:00",
+  "last_updated": "2026-12-24T01:36:48.300800+00:00",
   "sector_relative_strength": 0.0
  },
  {
@@ -21661,7 +21662,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:49.529647+00:00",
+  "last_updated": "2026-12-24T01:36:50.501863+00:00",
   "sector_relative_strength": 1.4
  },
  {
@@ -21718,7 +21719,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:52.009593+00:00",
+  "last_updated": "2026-12-24T01:36:52.156110+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -21775,7 +21776,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:10.199578+00:00",
+  "last_updated": "2026-12-24T01:37:08.081489+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -21828,8 +21829,8 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:39.205517+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:41.920263+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "IRFC",
@@ -21882,8 +21883,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:54.063002+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:54.108642+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "RITES",
@@ -21937,7 +21938,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:03.396672+00:00",
+  "last_updated": "2026-12-24T01:37:02.069194+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -21990,7 +21991,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:59.646590+00:00",
+  "last_updated": "2026-12-24T01:36:58.699417+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -22045,7 +22046,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:01.878773+00:00",
+  "last_updated": "2026-12-24T01:37:00.609687+00:00",
   "sector_relative_strength": 3.3
  },
  {
@@ -22099,7 +22100,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:49.889884+00:00",
+  "last_updated": "2026-12-24T01:36:50.836534+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -22152,7 +22153,7 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:43.762616+00:00",
+  "last_updated": "2026-12-24T01:36:45.766081+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -22206,8 +22207,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:37.749407+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:40.695401+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "KIRLOSENG",
@@ -22262,7 +22263,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:56.111246+00:00",
+  "last_updated": "2026-12-24T01:36:55.818538+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -22317,7 +22318,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:51.607004+00:00",
+  "last_updated": "2026-12-24T01:36:52.069343+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -22371,7 +22372,7 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:43.810586+00:00",
+  "last_updated": "2026-12-24T01:36:45.713679+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -22422,7 +22423,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:42.682419+00:00",
+  "last_updated": "2026-12-24T01:36:44.963030+00:00",
   "sector_relative_strength": 10.9
  },
  {
@@ -22473,7 +22474,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:48.160355+00:00",
+  "last_updated": "2026-12-24T01:36:49.470954+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -22526,7 +22527,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:03.430242+00:00",
+  "last_updated": "2026-12-24T01:37:01.932807+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -22581,8 +22582,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:04.693513+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:37:02.906959+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "PATANJALI",
@@ -22635,7 +22636,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:01.080316+00:00",
+  "last_updated": "2026-12-24T01:36:59.990155+00:00",
   "sector_relative_strength": 0.0
  },
  {
@@ -22689,7 +22690,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:10.298280+00:00",
+  "last_updated": "2026-12-24T01:37:08.156240+00:00",
   "sector_relative_strength": 0.0
  },
  {
@@ -22743,7 +22744,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:54.694956+00:00",
+  "last_updated": "2026-12-24T01:36:54.748654+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -22798,7 +22799,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:47.808280+00:00",
+  "last_updated": "2026-12-24T01:36:49.230039+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -22852,8 +22853,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:50.526411+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:51.223005+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "BHARATCOAL",
@@ -22906,8 +22907,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:42.351012+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:36:44.605729+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "TITAGARH",
@@ -22962,7 +22963,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:07.591755+00:00",
+  "last_updated": "2026-12-24T01:37:05.779109+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -23016,7 +23017,7 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:05.975089+00:00",
+  "last_updated": "2026-12-24T01:37:04.376492+00:00",
   "sector_relative_strength": 23.1
  },
  {
@@ -23073,7 +23074,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:50.385695+00:00",
+  "last_updated": "2026-12-24T01:36:51.164277+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -23127,8 +23128,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:54.794470+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:54.793683+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "JAINREC",
@@ -23181,8 +23182,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:54.257270+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:36:54.380444+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "BERGEPAINT",
@@ -23235,8 +23236,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:42.336568+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:36:44.648930+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "INDUSTOWER",
@@ -23289,7 +23290,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:53.280103+00:00",
+  "last_updated": "2026-12-24T01:36:53.483109+00:00",
   "sector_relative_strength": -12.6
  },
  {
@@ -23344,8 +23345,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:53.859369+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:54.107314+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "IRCON",
@@ -23398,7 +23399,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:53.760288+00:00",
+  "last_updated": "2026-12-24T01:36:53.909497+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -23454,7 +23455,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:06.798893+00:00",
+  "last_updated": "2026-12-24T01:37:05.052091+00:00",
   "sector_relative_strength": 3.3
  },
  {
@@ -23507,7 +23508,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:47.293102+00:00",
+  "last_updated": "2026-12-24T01:36:48.595479+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -23561,7 +23562,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:54.877301+00:00",
+  "last_updated": "2026-12-24T01:36:54.861631+00:00",
   "sector_relative_strength": -10.9
  },
  {
@@ -23614,8 +23615,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:44.849663+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:36:46.720128+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "PAGEIND",
@@ -23668,7 +23669,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:00.841897+00:00",
+  "last_updated": "2026-12-24T01:36:59.946405+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -23725,7 +23726,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:01.473946+00:00",
+  "last_updated": "2026-12-24T01:37:00.346753+00:00",
   "sector_relative_strength": -12.6
  },
  {
@@ -23776,8 +23777,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:06.397579+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:37:04.754998+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "CHAMBLFERT",
@@ -23831,8 +23832,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:44.467424+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:36:46.293949+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "OLECTRA",
@@ -23887,7 +23888,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:00.701487+00:00",
+  "last_updated": "2026-12-24T01:36:59.722345+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -23942,7 +23943,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:39.546516+00:00",
+  "last_updated": "2026-12-24T01:36:42.198562+00:00",
   "sector_relative_strength": 1.4
  },
  {
@@ -23996,8 +23997,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:00.003462+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:36:59.116745+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "ARE&M",
@@ -24050,7 +24051,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:40.113762+00:00",
+  "last_updated": "2026-12-24T01:36:42.578069+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -24105,8 +24106,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:54.656517+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:54.588265+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "TIINDIA",
@@ -24159,7 +24160,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:07.501595+00:00",
+  "last_updated": "2026-12-24T01:37:05.669294+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -24215,7 +24216,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:55.091659+00:00",
+  "last_updated": "2026-12-24T01:36:54.993507+00:00",
   "sector_relative_strength": -10.9
  },
  {
@@ -24271,7 +24272,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:05.202245+00:00",
+  "last_updated": "2026-12-24T01:37:03.342367+00:00",
   "sector_relative_strength": 1.4
  },
  {
@@ -24324,7 +24325,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:41.889060+00:00",
+  "last_updated": "2026-12-24T01:36:44.430859+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -24380,7 +24381,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:38.500171+00:00",
+  "last_updated": "2026-12-24T01:36:41.374657+00:00",
   "sector_relative_strength": -3.6
  },
  {
@@ -24434,7 +24435,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:55.785999+00:00",
+  "last_updated": "2026-12-24T01:36:55.563473+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -24489,8 +24490,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:52.890040+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:36:53.183750+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "ONESOURCE",
@@ -24542,7 +24543,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:00.749646+00:00",
+  "last_updated": "2026-12-24T01:36:59.724839+00:00",
   "sector_relative_strength": 23.1
  },
  {
@@ -24596,8 +24597,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:08.812759+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:37:07.616279+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "JKCEMENT",
@@ -24649,8 +24650,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:54.725458+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:36:54.676060+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "PFC",
@@ -24703,8 +24704,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:01.551669+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:37:00.317061+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "AWL",
@@ -24757,7 +24758,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:40.807010+00:00",
+  "last_updated": "2026-12-24T01:36:43.266357+00:00",
   "sector_relative_strength": 0.0
  },
  {
@@ -24811,7 +24812,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:07.102399+00:00",
+  "last_updated": "2026-12-24T01:37:05.360729+00:00",
   "sector_relative_strength": 3.3
  },
  {
@@ -24867,8 +24868,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:03.196445+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:37:01.780030+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "PCBL",
@@ -24922,8 +24923,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:01.144831+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:37:00.040083+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "RAMCOCEM",
@@ -24976,8 +24977,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:03.069834+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:37:01.693694+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "ZEEL",
@@ -25030,7 +25031,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:09.947957+00:00",
+  "last_updated": "2026-12-24T01:37:07.890579+00:00",
   "sector_relative_strength": -12.6
  },
  {
@@ -25084,7 +25085,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:46.493098+00:00",
+  "last_updated": "2026-12-24T01:36:48.145754+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -25140,7 +25141,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:55.177366+00:00",
+  "last_updated": "2026-12-24T01:36:55.169854+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -25196,7 +25197,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:07.551316+00:00",
+  "last_updated": "2026-12-24T01:37:05.640919+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -25250,8 +25251,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:01.667294+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:37:00.578476+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "GALLANTT",
@@ -25304,8 +25305,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:48.742567+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:36:49.851959+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "IDEA",
@@ -25356,7 +25357,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:52.284290+00:00",
+  "last_updated": "2026-12-24T01:36:52.536433+00:00",
   "sector_relative_strength": -12.6
  },
  {
@@ -25409,8 +25410,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:52.189281+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:52.636825+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "GMRAIRPORT",
@@ -25462,7 +25463,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:49.295079+00:00",
+  "last_updated": "2026-12-24T01:36:50.300667+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -25517,8 +25518,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:57.100639+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:36:56.465726+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "JBMA",
@@ -25571,7 +25572,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:54.445238+00:00",
+  "last_updated": "2026-12-24T01:36:54.413927+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -25625,8 +25626,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:38.146278+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:36:41.057020+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "TMPV",
@@ -25676,7 +25677,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:07.931555+00:00",
+  "last_updated": "2026-12-24T01:37:06.028910+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -25731,7 +25732,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:00.159770+00:00",
+  "last_updated": "2026-12-24T01:36:59.384709+00:00",
   "sector_relative_strength": -10.9
  },
  {
@@ -25787,8 +25788,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:52.432581+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:52.823649+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "ASTRAL",
@@ -25841,7 +25842,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:40.416075+00:00",
+  "last_updated": "2026-12-24T01:36:42.828710+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -25895,7 +25896,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:45.016640+00:00",
+  "last_updated": "2026-12-24T01:36:46.892775+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -25948,7 +25949,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:54.218577+00:00",
+  "last_updated": "2026-12-24T01:36:54.325922+00:00",
   "sector_relative_strength": 3.3
  },
  {
@@ -25998,7 +25999,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:08.332894+00:00",
+  "last_updated": "2026-12-24T01:37:06.266022+00:00",
   "sector_relative_strength": -12.6
  },
  {
@@ -26052,7 +26053,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:55.408214+00:00",
+  "last_updated": "2026-12-24T01:36:55.196988+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -26106,7 +26107,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:09.589297+00:00",
+  "last_updated": "2026-12-24T01:37:07.635439+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -26161,7 +26162,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:55.663469+00:00",
+  "last_updated": "2026-12-24T01:36:55.478361+00:00",
   "sector_relative_strength": 3.3
  },
  {
@@ -26215,8 +26216,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:39.333811+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:36:41.971954+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "SCHNEIDER",
@@ -26273,7 +26274,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:04.411659+00:00",
+  "last_updated": "2026-12-24T01:37:02.872240+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -26325,8 +26326,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:46.210287+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:36:47.819562+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "KSB",
@@ -26378,7 +26379,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:56.369330+00:00",
+  "last_updated": "2026-12-24T01:36:56.134826+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -26433,8 +26434,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:06.570969+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:37:04.940811+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "CANHLIFE",
@@ -26489,8 +26490,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:43.488301+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:45.602118+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "RVNL",
@@ -26542,7 +26543,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:03.839720+00:00",
+  "last_updated": "2026-12-24T01:37:02.300291+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -26595,7 +26596,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:39.299270+00:00",
+  "last_updated": "2026-12-24T01:36:41.908769+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -26639,7 +26640,7 @@
    "\u2717 ROE 7%"
   ],
   "technical_summary": "Downtrend, RSI 33, ADX 20, MACD hist -2.76, vol 0.6x avg",
-  "fundamental_summary": "PE 38.07125, PEG 7.91, ROE 7%, D/E 15.697, rev growth -4%",
+  "fundamental_summary": "PE 38.18854, PEG 7.91, ROE 7%, D/E 15.697, rev growth -4%",
   "investment_thesis": "Downtrend; price 626.2 vs 50EMA 662.1 / 200EMA 749.7. Fundamentals score 47/100 (ROE 7%, earnings growth -40%). Deteriorating fundamentals/technicals; capital better deployed elsewhere.",
   "key_strengths": [
    "Low debt"
@@ -26649,8 +26650,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:47.117301+00:00",
-  "sector_relative_strength": -6.0
+  "last_updated": "2026-12-24T01:36:48.553703+00:00",
+  "sector_relative_strength": -5.7
  },
  {
   "symbol": "NIACL",
@@ -26701,8 +26702,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:59.891708+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:36:59.041037+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "ADANIGREEN",
@@ -26758,7 +26759,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:38.596541+00:00",
+  "last_updated": "2026-12-24T01:36:41.325296+00:00",
   "sector_relative_strength": -10.9
  },
  {
@@ -26814,7 +26815,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:40.532365+00:00",
+  "last_updated": "2026-12-24T01:36:42.897156+00:00",
   "sector_relative_strength": -10.9
  },
  {
@@ -26867,7 +26868,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:03.550588+00:00",
+  "last_updated": "2026-12-24T01:37:02.166246+00:00",
   "sector_relative_strength": -10.9
  },
  {
@@ -26918,7 +26919,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:00.673859+00:00",
+  "last_updated": "2026-12-24T01:36:59.650971+00:00",
   "sector_relative_strength": 5.8
  },
  {
@@ -26972,8 +26973,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:04.006863+00:00",
-  "sector_relative_strength": -9.7
+  "last_updated": "2026-12-24T01:37:02.495823+00:00",
+  "sector_relative_strength": -9.9
  },
  {
   "symbol": "TEGA",
@@ -27026,7 +27027,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:14:07.164070+00:00",
+  "last_updated": "2026-12-24T01:37:05.488634+00:00",
   "sector_relative_strength": 1.0
  },
  {
@@ -27081,7 +27082,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-23T19:13:38.958712+00:00",
+  "last_updated": "2026-12-24T01:36:41.633025+00:00",
   "sector_relative_strength": 1.0
  }
 ]
