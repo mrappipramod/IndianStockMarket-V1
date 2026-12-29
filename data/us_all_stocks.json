@@ -51,7 +51,7 @@
    "Rich valuation (PE 63)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-28T22:52:25.685998+00:00",
+  "last_updated": "2026-12-29T03:49:38.677914+00:00",
   "sector_relative_strength": -1.7
  },
  {
@@ -109,8 +109,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-28T22:52:26.508783+00:00",
-  "sector_relative_strength": 5.5
+  "last_updated": "2026-12-29T03:49:39.329186+00:00",
+  "sector_relative_strength": 5.6
  },
  {
   "symbol": "ABNB",
@@ -166,8 +166,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-28T22:52:22.694181+00:00",
-  "sector_relative_strength": -3.6
+  "last_updated": "2026-12-29T03:49:35.421648+00:00",
+  "sector_relative_strength": -3.5
  },
  {
   "symbol": "AMZN",
@@ -182,16 +182,16 @@
   "risk_score": 76.0,
   "overall_score": 77.5,
   "recommendation": "BUY",
-  "target_price": 294.74,
+  "target_price": 294.75,
   "upside_percent": 7.6,
   "stop_loss": 260.24,
-  "entry_signal": "BUY ON DIPS",
-  "entry_score": 60.0,
+  "entry_signal": "ENTER NOW",
+  "entry_score": 85.0,
   "entry_zone_low": 265.44,
   "entry_zone_high": 276.72,
   "risk_reward": 1.5,
   "extension_atr": 1.6,
-  "entry_note": "Price is 1.6 ATRs above 20EMA, RSI 63, 1-month move +8%, risk-reward 1.5:1 at current price. Acceptable but better entry in the 265.44\u2013276.72 pullback zone.",
+  "entry_note": "Price is 1.6 ATRs above 20EMA, RSI 63, 1-month move +8%, risk-reward 1.5:1 at current price. Entry conditions favorable at current levels.",
   "week52_position": 85.6,
   "data_quality": "12/12",
   "data_quality_pct": 100,
@@ -222,8 +222,8 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-28T22:52:25.587507+00:00",
-  "sector_relative_strength": -3.6
+  "last_updated": "2026-12-29T03:49:38.603268+00:00",
+  "sector_relative_strength": -3.5
  },
  {
   "symbol": "AJG",
@@ -278,8 +278,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-28T22:52:24.373656+00:00",
-  "sector_relative_strength": 4.6
+  "last_updated": "2026-12-29T03:49:36.878113+00:00",
+  "sector_relative_strength": 4.7
  },
  {
   "symbol": "ALL",
@@ -296,10 +296,10 @@
   "recommendation": "BUY",
   "target_price": 285.6,
   "upside_percent": 8.3,
-  "stop_loss": 252.71,
+  "stop_loss": 252.69,
   "entry_signal": "ENTER NOW",
   "entry_score": 100,
-  "entry_zone_low": 257.76,
+  "entry_zone_low": 257.74,
   "entry_zone_high": 281.4,
   "risk_reward": 1.98,
   "extension_atr": 0.8,
@@ -321,7 +321,7 @@
    "\u2713 D/E 23",
    "\u2713 ROE 39%"
   ],
-  "technical_summary": "Uptrend, RSI 56, ADX 19, MACD hist +0.65, vol 0.6x avg",
+  "technical_summary": "Uptrend, RSI 56, ADX 19, MACD hist +0.65, vol 0.7x avg",
   "fundamental_summary": "PE 6.015967, PEG 0.36, ROE 39%, D/E 23.207, rev growth 0%",
   "investment_thesis": "Uptrend; price 263.7 vs 50EMA 257.4 / 200EMA 240.5. Fundamentals score 73/100 (ROE 39%, earnings growth -42%). Constructive but awaiting fuller confirmation.",
   "key_strengths": [
@@ -333,64 +333,8 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-28T22:52:24.843472+00:00",
-  "sector_relative_strength": 4.6
- },
- {
-  "symbol": "AMGN",
-  "company_name": "Amgen Inc.",
-  "sector": "Healthcare",
-  "industry": "Drug Manufacturers - General",
-  "current_price": 474.83,
-  "technical_score": 85.7,
-  "fundamental_score": 65.0,
-  "momentum_score": 72.7,
-  "quality_score": 93.0,
-  "risk_score": 59.0,
-  "overall_score": 75.9,
-  "recommendation": "BUY",
-  "target_price": 505.13,
-  "upside_percent": 6.4,
-  "stop_loss": 454.63,
-  "entry_signal": "ENTER NOW",
-  "entry_score": 100,
-  "entry_zone_low": 463.72,
-  "entry_zone_high": 490.97,
-  "risk_reward": 1.5,
-  "extension_atr": 0.4,
-  "entry_note": "Price is 0.4 ATRs above 20EMA, RSI 55, 1-month move +0%, risk-reward 1.5:1 at current price. Entry conditions favorable at current levels.",
-  "week52_position": 92.3,
-  "data_quality": "12/12",
-  "data_quality_pct": 100,
-  "score_drivers": [
-   "\u2713 price vs 200EMA",
-   "\u2713 price vs 50EMA",
-   "\u2713 50>200 EMA structure",
-   "\u2713 higher highs & lows",
-   "\u2713 accumulation (A/D)",
-   "\u2713 RSI healthy (55)",
-   "\u2717 MACD positive",
-   "\u2713 PE 28",
-   "\u2713 earnings growth 19%",
-   "\u2713 revenue growth 8%",
-   "\u2717 D/E 376",
-   "\u2713 ROE 78%"
-  ],
-  "technical_summary": "Uptrend, RSI 55, ADX 24, MACD hist -1.01, vol 0.6x avg",
-  "fundamental_summary": "PE 27.526377, PEG 2.26, ROE 78%, D/E 376.303, rev growth 8%",
-  "investment_thesis": "Uptrend; price 474.8 vs 50EMA 458.4 / 200EMA 403.9. Fundamentals score 65/100 (ROE 78%, earnings growth 19%). Constructive but awaiting fuller confirmation.",
-  "key_strengths": [
-   "High ROE (78%)",
-   "Strong earnings growth (19%)",
-   "Uptrend",
-   "Accumulation pattern (A/D rising)"
-  ],
-  "key_risks": [
-   "Elevated leverage"
-  ],
-  "is_breakout": false,
-  "last_updated": "2026-12-28T22:52:25.435379+00:00",
-  "sector_relative_strength": 14.1
+  "last_updated": "2026-12-29T03:49:37.477881+00:00",
+  "sector_relative_strength": 4.7
  },
  {
   "symbol": "AIZ",
@@ -444,8 +388,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-28T22:52:24.187245+00:00",
-  "sector_relative_strength": 4.6
+  "last_updated": "2026-12-29T03:49:36.832265+00:00",
+  "sector_relative_strength": 4.7
  },
  {
   "symbol": "A",
@@ -460,16 +404,16 @@
   "risk_score": 72.0,
   "overall_score": 75.1,
   "recommendation": "BUY",
-  "target_price": 197.22,
+  "target_price": 197.23,
   "upside_percent": 6.7,
   "stop_loss": 176.58,
-  "entry_signal": "BUY ON DIPS",
-  "entry_score": 75.0,
+  "entry_signal": "ENTER NOW",
+  "entry_score": 100,
   "entry_zone_low": 180.11,
   "entry_zone_high": 189.93,
   "risk_reward": 1.5,
   "extension_atr": 0.7,
-  "entry_note": "Price is 0.7 ATRs above 20EMA, RSI 57, 1-month move +3%, risk-reward 1.5:1 at current price. Acceptable but better entry in the 180.11\u2013189.93 pullback zone.",
+  "entry_note": "Price is 0.7 ATRs above 20EMA, RSI 57, 1-month move +3%, risk-reward 1.5:1 at current price. Entry conditions favorable at current levels.",
   "week52_position": 94.9,
   "data_quality": "12/12",
   "data_quality_pct": 100,
@@ -499,8 +443,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-28T22:52:22.745851+00:00",
-  "sector_relative_strength": 14.1
+  "last_updated": "2026-12-29T03:49:35.350259+00:00",
+  "sector_relative_strength": 14.2
  },
  {
   "symbol": "ADP",
@@ -553,7 +497,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-28T22:52:23.495941+00:00",
+  "last_updated": "2026-12-29T03:49:36.196295+00:00",
   "sector_relative_strength": -1.7
  },
  {
@@ -609,7 +553,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-28T22:52:26.312682+00:00",
+  "last_updated": "2026-12-29T03:49:39.256515+00:00",
   "sector_relative_strength": -1.7
  },
  {
@@ -666,8 +610,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-28T22:52:23.963057+00:00",
-  "sector_relative_strength": 4.6
+  "last_updated": "2026-12-29T03:49:36.838451+00:00",
+  "sector_relative_strength": 4.7
  },
  {
   "symbol": "ABBV",
@@ -718,8 +662,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-28T22:52:22.807188+00:00",
-  "sector_relative_strength": 14.1
+  "last_updated": "2026-12-29T03:49:35.431104+00:00",
+  "sector_relative_strength": 14.2
  },
  {
   "symbol": "AME",
@@ -773,8 +717,63 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-28T22:52:25.353585+00:00",
-  "sector_relative_strength": -12.1
+  "last_updated": "2026-12-29T03:49:38.072908+00:00",
+  "sector_relative_strength": -12.0
+ },
+ {
+  "symbol": "AMGN",
+  "company_name": "Amgen Inc.",
+  "sector": "Healthcare",
+  "industry": "Drug Manufacturers - General",
+  "current_price": 474.83,
+  "technical_score": 77.7,
+  "fundamental_score": 65.0,
+  "momentum_score": 72.7,
+  "quality_score": 93.0,
+  "risk_score": 59.0,
+  "overall_score": 73.1,
+  "recommendation": "BUY",
+  "target_price": 505.13,
+  "upside_percent": 6.4,
+  "stop_loss": 454.63,
+  "entry_signal": "ENTER NOW",
+  "entry_score": 100,
+  "entry_zone_low": 463.72,
+  "entry_zone_high": 490.97,
+  "risk_reward": 1.5,
+  "extension_atr": 0.4,
+  "entry_note": "Price is 0.4 ATRs above 20EMA, RSI 55, 1-month move +0%, risk-reward 1.5:1 at current price. Entry conditions favorable at current levels.",
+  "week52_position": 92.3,
+  "data_quality": "12/12",
+  "data_quality_pct": 100,
+  "score_drivers": [
+   "\u2713 price vs 200EMA",
+   "\u2713 price vs 50EMA",
+   "\u2713 50>200 EMA structure",
+   "\u2713 higher highs & lows",
+   "\u2717 accumulation (A/D)",
+   "\u2713 RSI healthy (55)",
+   "\u2717 MACD positive",
+   "\u2713 PE 28",
+   "\u2713 earnings growth 19%",
+   "\u2713 revenue growth 8%",
+   "\u2717 D/E 376",
+   "\u2713 ROE 78%"
+  ],
+  "technical_summary": "Uptrend, RSI 55, ADX 24, MACD hist -1.01, vol 0.6x avg",
+  "fundamental_summary": "PE 27.526377, PEG 2.26, ROE 78%, D/E 376.303, rev growth 8%",
+  "investment_thesis": "Uptrend; price 474.8 vs 50EMA 458.4 / 200EMA 403.9. Fundamentals score 65/100 (ROE 78%, earnings growth 19%). Constructive but awaiting fuller confirmation.",
+  "key_strengths": [
+   "High ROE (78%)",
+   "Strong earnings growth (19%)",
+   "Uptrend"
+  ],
+  "key_risks": [
+   "Elevated leverage"
+  ],
+  "is_breakout": false,
+  "last_updated": "2026-12-29T03:49:38.147082+00:00",
+  "sector_relative_strength": 14.2
  },
  {
   "symbol": "AAPL",
@@ -828,7 +827,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-28T22:52:22.721750+00:00",
+  "last_updated": "2026-12-29T03:49:35.558375+00:00",
   "sector_relative_strength": -1.7
  },
  {
@@ -883,7 +882,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-28T22:52:23.306440+00:00",
+  "last_updated": "2026-12-29T03:49:36.130574+00:00",
   "sector_relative_strength": -1.7
  },
  {
@@ -938,8 +937,8 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-28T22:52:22.654219+00:00",
-  "sector_relative_strength": 4.6
+  "last_updated": "2026-12-29T03:49:35.323063+00:00",
+  "sector_relative_strength": 4.7
  },
  {
   "symbol": "ABT",
@@ -994,8 +993,8 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-28T22:52:22.958280+00:00",
-  "sector_relative_strength": 14.1
+  "last_updated": "2026-12-29T03:49:35.422841+00:00",
+  "sector_relative_strength": 14.2
  },
  {
   "symbol": "APA",
@@ -1049,8 +1048,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-28T22:52:26.194511+00:00",
-  "sector_relative_strength": -3.5
+  "last_updated": "2026-12-29T03:49:38.846023+00:00",
+  "sector_relative_strength": -3.4
  },
  {
   "symbol": "ALLE",
@@ -1104,8 +1103,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-28T22:52:24.901147+00:00",
-  "sector_relative_strength": -12.1
+  "last_updated": "2026-12-29T03:49:37.536775+00:00",
+  "sector_relative_strength": -12.0
  },
  {
   "symbol": "AEP",
@@ -1161,7 +1160,7 @@
    "Elevated leverage"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-28T22:52:24.087940+00:00",
+  "last_updated": "2026-12-29T03:49:36.749482+00:00",
   "sector_relative_strength": 0.1
  },
  {
@@ -1219,8 +1218,8 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-28T22:52:25.659633+00:00",
-  "sector_relative_strength": 25.5
+  "last_updated": "2026-12-29T03:49:38.228095+00:00",
+  "sector_relative_strength": 25.6
  },
  {
   "symbol": "ACN",
@@ -1275,7 +1274,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-28T22:52:23.291077+00:00",
+  "last_updated": "2026-12-29T03:49:35.961305+00:00",
   "sector_relative_strength": -1.7
  },
  {
@@ -1328,8 +1327,8 @@
    "Elevated leverage"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-28T22:52:25.997063+00:00",
-  "sector_relative_strength": 4.6
+  "last_updated": "2026-12-29T03:49:38.706204+00:00",
+  "sector_relative_strength": 4.7
  },
  {
   "symbol": "AEE",
@@ -1383,7 +1382,7 @@
    "Elevated leverage"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-28T22:52:23.897431+00:00",
+  "last_updated": "2026-12-29T03:49:36.662991+00:00",
   "sector_relative_strength": 0.1
  },
  {
@@ -1439,7 +1438,7 @@
    "Rich valuation (PE 103)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-28T22:52:25.122030+00:00",
+  "last_updated": "2026-12-29T03:49:38.048216+00:00",
   "sector_relative_strength": -1.7
  },
  {
@@ -1487,8 +1486,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-28T22:52:26.915253+00:00",
-  "sector_relative_strength": 0.0
+  "last_updated": "2026-12-29T03:49:39.870463+00:00",
+  "sector_relative_strength": -1.0
  },
  {
   "symbol": "AMAT",
@@ -1545,7 +1544,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-28T22:52:24.997664+00:00",
+  "last_updated": "2026-12-29T03:49:37.517881+00:00",
   "sector_relative_strength": -1.7
  },
  {
@@ -1597,8 +1596,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-28T22:52:24.577595+00:00",
-  "sector_relative_strength": -22.9
+  "last_updated": "2026-12-29T03:49:37.482060+00:00",
+  "sector_relative_strength": -22.8
  },
  {
   "symbol": "ARES",
@@ -1654,8 +1653,8 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-28T22:52:26.925118+00:00",
-  "sector_relative_strength": 4.6
+  "last_updated": "2026-12-29T03:49:39.607247+00:00",
+  "sector_relative_strength": 4.7
  },
  {
   "symbol": "AVGO",
@@ -1703,8 +1702,8 @@
    "Death cross"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-28T22:52:26.995433+00:00",
-  "sector_relative_strength": 0.0
+  "last_updated": "2026-12-29T03:49:39.867841+00:00",
+  "sector_relative_strength": -1.0
  },
  {
   "symbol": "ALGN",
@@ -1757,8 +1756,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-28T22:52:24.653697+00:00",
-  "sector_relative_strength": 14.1
+  "last_updated": "2026-12-29T03:49:37.383577+00:00",
+  "sector_relative_strength": 14.2
  },
  {
   "symbol": "AMP",
@@ -1813,8 +1812,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-28T22:52:25.517676+00:00",
-  "sector_relative_strength": 4.6
+  "last_updated": "2026-12-29T03:49:38.122802+00:00",
+  "sector_relative_strength": 4.7
  },
  {
   "symbol": "AKAM",
@@ -1869,7 +1868,7 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-28T22:52:24.422972+00:00",
+  "last_updated": "2026-12-29T03:49:37.364062+00:00",
   "sector_relative_strength": -1.7
  },
  {
@@ -1923,56 +1922,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-28T22:52:23.318418+00:00",
+  "last_updated": "2026-12-29T03:49:36.053727+00:00",
   "sector_relative_strength": -1.7
- },
- {
-  "symbol": "AXON",
-  "company_name": "AXON",
-  "sector": "Unknown",
-  "industry": "Unknown",
-  "current_price": 432.0,
-  "technical_score": 38.0,
-  "fundamental_score": 50.0,
-  "momentum_score": 68.0,
-  "quality_score": 50.0,
-  "risk_score": 60.0,
-  "overall_score": 49.0,
-  "recommendation": "HOLD",
-  "target_price": 432.0,
-  "upside_percent": 0.0,
-  "stop_loss": 397.44,
-  "entry_signal": "NO ENTRY",
-  "entry_score": 65.0,
-  "entry_zone_low": 405.39,
-  "entry_zone_high": 444.66,
-  "risk_reward": 0,
-  "extension_atr": 1.4,
-  "entry_note": "Price is 1.4 ATRs above 20EMA, RSI 62, 1-month move +19%, risk-reward 0.0:1 at current price. Not a buy candidate.",
-  "week52_position": 37.9,
-  "data_quality": "1/12",
-  "data_quality_pct": 8,
-  "score_drivers": [
-   "\u2717 price vs 200EMA",
-   "\u2713 price vs 50EMA",
-   "\u2717 50>200 EMA structure",
-   "\u2717 higher highs & lows",
-   "\u2713 accumulation (A/D)",
-   "\u2713 RSI healthy (62)",
-   "\u2713 MACD positive"
-  ],
-  "technical_summary": "Sideways, RSI 62, ADX 25, MACD hist +4.72, vol 0.7x avg, patterns: Doji",
-  "fundamental_summary": "PE n/a, PEG n/a, ROE 0%, D/E n/a, rev growth 0%",
-  "investment_thesis": "Sideways; price 432.0 vs 50EMA 396.6 / 200EMA 458.9. Fundamentals score 50/100 (ROE 0%, earnings growth 0%). Mixed signals; no edge at current levels.",
-  "key_strengths": [
-   "Accumulation pattern (A/D rising)"
-  ],
-  "key_risks": [
-   "Standard market risk"
-  ],
-  "is_breakout": false,
-  "last_updated": "2026-12-28T22:52:26.984376+00:00",
-  "sector_relative_strength": 0.0
  },
  {
   "symbol": "AOS",
@@ -2027,8 +1978,8 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-28T22:52:26.037783+00:00",
-  "sector_relative_strength": -12.1
+  "last_updated": "2026-12-29T03:49:38.784615+00:00",
+  "sector_relative_strength": -12.0
  },
  {
   "symbol": "APTV",
@@ -2079,8 +2030,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-28T22:52:26.663478+00:00",
-  "sector_relative_strength": -3.6
+  "last_updated": "2026-12-29T03:49:39.492888+00:00",
+  "sector_relative_strength": -3.5
  },
  {
   "symbol": "AFL",
@@ -2132,8 +2083,8 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-28T22:52:24.017847+00:00",
-  "sector_relative_strength": 4.6
+  "last_updated": "2026-12-29T03:49:36.834755+00:00",
+  "sector_relative_strength": 4.7
  },
  {
   "symbol": "AVY",
@@ -2180,8 +2131,8 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-28T22:52:26.989470+00:00",
-  "sector_relative_strength": 0.0
+  "last_updated": "2026-12-29T03:49:39.873018+00:00",
+  "sector_relative_strength": -1.0
  },
  {
   "symbol": "APD",
@@ -2233,8 +2184,8 @@
    "Rich valuation (PE 124)"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-28T22:52:26.193600+00:00",
-  "sector_relative_strength": -22.9
+  "last_updated": "2026-12-29T03:49:38.901610+00:00",
+  "sector_relative_strength": -22.8
  },
  {
   "symbol": "ATO",
@@ -2288,7 +2239,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-28T22:52:26.804152+00:00",
+  "last_updated": "2026-12-29T03:49:39.546124+00:00",
   "sector_relative_strength": 0.1
  },
  {
@@ -2344,8 +2295,8 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-28T22:52:23.380543+00:00",
-  "sector_relative_strength": -29.5
+  "last_updated": "2026-12-29T03:49:36.180072+00:00",
+  "sector_relative_strength": -29.4
  },
  {
   "symbol": "ADSK",
@@ -2400,7 +2351,7 @@
    "Bearish trend structure"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-28T22:52:23.606122+00:00",
+  "last_updated": "2026-12-29T03:49:36.187946+00:00",
   "sector_relative_strength": -1.7
  },
  {
@@ -2453,8 +2404,8 @@
    "Declining earnings"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-28T22:52:25.021620+00:00",
-  "sector_relative_strength": -3.6
+  "last_updated": "2026-12-29T03:49:37.967113+00:00",
+  "sector_relative_strength": -3.5
  },
  {
   "symbol": "APO",
@@ -2504,7 +2455,7 @@
    "Standard market risk"
   ],
   "is_breakout": false,
-  "last_updated": "2026-12-28T22:52:26.306012+00:00",
-  "sector_relative_strength": 4.6
+  "last_updated": "2026-12-29T03:49:39.371242+00:00",
+  "sector_relative_strength": 4.7
  }
 ]
